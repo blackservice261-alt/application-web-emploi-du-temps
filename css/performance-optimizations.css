@@ -1,0 +1,159 @@
+/* Optimisations de performance pour les modales */
+
+/* Optimiser les transitions */
+.modal.fade .modal-dialog {
+  transition: transform 0.15s ease-out;
+  will-change: transform;
+}
+
+/* Optimiser les animations */
+.modal-content {
+  will-change: opacity, transform;
+}
+
+/* Réduire les reflows forcés */
+.modal.show {
+  transform: none !important;
+}
+
+/* Optimiser les transitions Bootstrap */
+.fade {
+  transition: opacity 0.15s linear;
+  will-change: opacity;
+}
+
+/* Optimiser les animations de backdrop */
+.modal-backdrop {
+  transition: opacity 0.15s linear;
+  will-change: opacity;
+}
+
+/* Optimiser les boutons dans les modales */
+.modal .btn {
+  transition: all 0.15s ease-in-out;
+  will-change: transform, opacity;
+}
+
+/* Optimiser les formulaires dans les modales */
+.modal .form-control {
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Optimiser les icônes FontAwesome */
+.modal .fas,
+.modal .far,
+.modal .fab {
+  will-change: transform;
+}
+
+/* Optimiser les tableaux dans les modales */
+.modal .table {
+  will-change: auto;
+}
+
+/* Optimiser les listes dans les modales */
+.modal .list-group {
+  will-change: auto;
+}
+
+/* Optimiser les alertes dans les modales */
+.modal .alert {
+  transition: opacity 0.15s linear;
+  will-change: opacity;
+}
+
+/* Optimiser les tooltips dans les modales */
+.modal [data-bs-toggle="tooltip"] {
+  will-change: auto;
+}
+
+/* Optimiser les popovers dans les modales */
+.modal [data-bs-toggle="popover"] {
+  will-change: auto;
+}
+
+/* Optimiser les dropdowns dans les modales */
+.modal .dropdown-menu {
+  will-change: auto;
+}
+
+/* Optimiser les tabs dans les modales */
+.modal .tab-content {
+  will-change: auto;
+}
+
+/* Optimiser les accordions dans les modales */
+.modal .accordion-collapse {
+  will-change: auto;
+}
+
+/* Optimiser les carousels dans les modales */
+.modal .carousel {
+  will-change: auto;
+}
+
+/* Optimiser les spinners dans les modales */
+.modal .spinner-border,
+.modal .spinner-grow {
+  will-change: auto;
+}
+
+/* Optimiser les progress bars dans les modales */
+.modal .progress {
+  will-change: auto;
+}
+
+/* Optimiser les badges dans les modales */
+.modal .badge {
+  will-change: auto;
+}
+
+/* Optimiser les breadcrumbs dans les modales */
+.modal .breadcrumb {
+  will-change: auto;
+}
+
+/* Optimiser les pagination dans les modales */
+.modal .pagination {
+  will-change: auto;
+}
+
+/* Optimiser les navs dans les modales */
+.modal .nav {
+  will-change: auto;
+}
+
+/* Optimiser les navbars dans les modales */
+.modal .navbar {
+  will-change: auto;
+}
+
+/* Optimiser les cards dans les modales */
+.modal .card {
+  will-change: auto;
+}
+
+/* Optimiser les modals imbriquées */
+.modal .modal {
+  will-change: auto;
+}
+
+/* Optimiser les modals avec backdrop static */
+.modal[data-bs-backdrop="static"] {
+  will-change: auto;
+}
+
+/* Optimiser les modals avec keyboard false */
+.modal[data-bs-keyboard="false"] {
+  will-change: auto;
+}
+
+/* Optimiser les modals avec focus false */
+.modal[data-bs-focus="false"] {
+  will-change: auto;
+}
+
+/* Optimiser les modals avec show false */
+.modal[data-bs-show="false"] {
+  will-change: auto;
+} 

@@ -1,0 +1,27 @@
+Array
+(
+    [0] => Array
+        (
+            [idPM] => 1
+            [nom] => INFORMATIQUE L1 A
+        )
+
+    [1] => Array
+        (
+            [idPM] => 2
+            [nom] => DROIT L1 A
+        )
+
+    [2] => Array
+        (
+            [idPM] => 4
+            [nom] => COMMUNICATION L1 A
+        )
+
+    [3] => Array
+        (
+            [idPM] => 5
+            [nom] => SCIENCE ECONOMIQUE L1 A
+        )
+
+)

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Test Final des Modales</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="bootstrap-5.3.3-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="css/bootstrap5-compat.css" rel="stylesheet">
+    <link href="css/modal-fix.css" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        /* Test pour simuler votre environnement */
+        body:before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: #000;
+            opacity: 0.35;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Test Final des Modales</h1>
+        <p>Ce test vérifie que les modales fonctionnent correctement avec tous les correctifs appliqués.</p>
+        
+        <!-- Boutons pour tester différentes modales -->
+        <div class="row">
+            <div class="col-md-4">
+                <button type="button" class="btn btn-primary mb-3" data-bs-toggle="modal" data-bs-target="#testModal1">
+                    <i class="fas fa-eye"></i> Modale Voir
+                </button>
+            </div>
+            <div class="col-md-4">
+                <button type="button" class="btn btn-warning mb-3" data-bs-toggle="modal" data-bs-target="#testModal2">
+                    <i class="fas fa-edit"></i> Modale Modifier
+                </button>
+            </div>
+            <div class="col-md-4">
+                <button type="button" class="btn btn-danger mb-3" data-bs-toggle="modal" data-bs-target="#testModal3">
+                    <i class="fas fa-trash"></i> Modale Supprimer
+                </button>
+            </div>
+        </div>
+        
+        <!-- Modale 1 - Voir -->
+        <div class="modal fade" id="testModal1" tabindex="-1" aria-labelledby="testModal1Label" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header bg-info text-white">
+                        <h5 class="modal-title" id="testModal1Label">
+                            <i class="fas fa-eye"></i> Détails
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Cette modale simule une modale "Voir" comme dans vos listes.</p>
+                        <p>Si vous pouvez voir ce texte et interagir avec la modale, le problème est résolu !</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modale 2 - Modifier -->
+        <div class="modal fade" id="testModal2" tabindex="-1" aria-labelledby="testModal2Label" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header bg-warning text-white">
+                        <h5 class="modal-title" id="testModal2Label">
+                            <i class="fas fa-edit"></i> Modifier
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Cette modale simule une modale "Modifier" comme dans vos listes.</p>
+                        <form>
+                            <div class="mb-3">
+                                <label for="testInput" class="form-label">Champ de test</label>
+                                <input type="text" class="form-control" id="testInput" placeholder="Entrez du texte">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                        <button type="button" class="btn btn-primary">Sauvegarder</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modale 3 - Supprimer -->
+        <div class="modal fade" id="testModal3" tabindex="-1" aria-labelledby="testModal3Label" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header bg-danger text-white">
+                        <h5 class="modal-title" id="testModal3Label">
+                            <i class="fas fa-exclamation-triangle"></i> Confirmer la suppression
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Cette modale simule une modale de confirmation de suppression.</p>
+                        <p>Êtes-vous sûr de vouloir supprimer cet élément ?</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                        <button type="button" class="btn btn-danger">Supprimer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Test JavaScript pour vérifier que les modales fonctionnent
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page chargée, test des modales...');
+            
+            // Test d'ouverture automatique d'une modale après 3 secondes
+            setTimeout(function() {
+                const testModal = new bootstrap.Modal(document.getElementById('testModal1'));
+                testModal.show();
+                console.log('Modale ouverte automatiquement');
+            }, 3000);
+            
+            // Test des événements de modale
+            document.getElementById('testModal1').addEventListener('shown.bs.modal', function () {
+                console.log('Modale 1 ouverte avec succès');
+            });
+            
+            document.getElementById('testModal2').addEventListener('shown.bs.modal', function () {
+                console.log('Modale 2 ouverte avec succès');
+            });
+            
+            document.getElementById('testModal3').addEventListener('shown.bs.modal', function () {
+                console.log('Modale 3 ouverte avec succès');
+            });
+        });
+    </script>
+</body>
+</html> 

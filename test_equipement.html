@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Équipements</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; }
+        button { padding: 10px 15px; margin: 5px; cursor: pointer; }
+        pre { background: #f8f9fa; padding: 10px; border-radius: 3px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>Test des Équipements</h1>
+    
+    <div class="test-section">
+        <h3>Test de Connexion</h3>
+        <button onclick="testConnection()">Tester la connexion</button>
+        <div id="connection-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test des Salles</h3>
+        <button onclick="testSalles()">Lister les salles</button>
+        <div id="salles-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test d'Ajout d'Équipement</h3>
+        <button onclick="testAjout()">Ajouter un équipement de test</button>
+        <div id="ajout-result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test de Modification</h3>
+        <input type="number" id="equipement-id" placeholder="ID de l'équipement" style="width: 100px;">
+        <button onclick="testModification()">Modifier l'équipement</button>
+        <div id="modification-result"></div>
+    </div>
+
+    <script>
+        function displayResult(elementId, data, isError = false) {
+            const element = document.getElementById(elementId);
+            element.className = isError ? 'error' : 'success';
+            element.innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+        }
+
+        function testConnection() {
+            fetch('debug_equipement.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('connection-result', data, !data.success);
+                })
+                .catch(error => {
+                    displayResult('connection-result', {error: error.message}, true);
+                });
+        }
+
+        function testSalles() {
+            fetch('debug_equipement.php?action=salles')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('salles-result', data, !data.success);
+                })
+                .catch(error => {
+                    displayResult('salles-result', {error: error.message}, true);
+                });
+        }
+
+        function testAjout() {
+            const testData = {
+                nomEQ: 'Test Equipement ' + new Date().toISOString(),
+                typeEQ: 'Test Type',
+                etatEQ: 'Bon',
+                nomSL: 'ANPHY7', // Utiliser une salle existante
+                dateAQEQ: new Date().toISOString().split('T')[0]
+            };
+
+            fetch('ajouter_equipement.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(testData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                displayResult('ajout-result', data, !data.success);
+            })
+            .catch(error => {
+                displayResult('ajout-result', {error: error.message}, true);
+            });
+        }
+
+        function testModification() {
+            const id = document.getElementById('equipement-id').value;
+            if (!id) {
+                alert('Veuillez entrer un ID d\'équipement');
+                return;
+            }
+
+            const testData = {
+                idEQ: id,
+                nomEQ: 'Équipement Modifié ' + new Date().toISOString(),
+                typeEQ: 'Type Modifié',
+                etatEQ: 'Moyen',
+                nomSL: 'ANPHY7',
+                dateAQEQ: new Date().toISOString().split('T')[0]
+            };
+
+            fetch('modifier_equipement.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(testData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                displayResult('modification-result', data, !data.success);
+            })
+            .catch(error => {
+                displayResult('modification-result', {error: error.message}, true);
+            });
+        }
+    </script>
+</body>
+</html> 

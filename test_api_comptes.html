@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test API Comptes</title>
+    <script src="vendor/jquery/jquery.min.js"></script>
+</head>
+<body>
+    <h1>Test de l'API des comptes</h1>
+    
+    <button onclick="testGetComptes()">Test GET (Liste)</button>
+    <button onclick="testGetCompte(1)">Test GET (Compte ID=1)</button>
+    
+    <div id="result"></div>
+    
+    <script>
+        function testGetComptes() {
+            $('#result').html('Test en cours...');
+            
+            $.ajax({
+                url: 'api_comptes.php',
+                type: 'GET',
+                dataType: 'json',
+                success: function(response) {
+                    $('#result').html('<h3>Réponse GET (Liste):</h3><pre>' + JSON.stringify(response, null, 2) + '</pre>');
+                },
+                error: function(xhr, status, error) {
+                    $('#result').html('<h3>Erreur GET (Liste):</h3><p>Status: ' + status + '</p><p>Error: ' + error + '</p><p>Response: ' + xhr.responseText + '</p>');
+                }
+            });
+        }
+        
+        function testGetCompte(id) {
+            $('#result').html('Test en cours...');
+            
+            $.ajax({
+                url: 'api_comptes.php',
+                type: 'GET',
+                data: { id: id },
+                dataType: 'json',
+                success: function(response) {
+                    $('#result').html('<h3>Réponse GET (Compte ID=' + id + '):</h3><pre>' + JSON.stringify(response, null, 2) + '</pre>');
+                },
+                error: function(xhr, status, error) {
+                    $('#result').html('<h3>Erreur GET (Compte ID=' + id + '):</h3><p>Status: ' + status + '</p><p>Error: ' + error + '</p><p>Response: ' + xhr.responseText + '</p>');
+                }
+            });
+        }
+    </script>
+</body>
+</html> 

@@ -1,0 +1,185 @@
+/* Styles pour l'emploi du temps */
+.timetable-header {
+    background: linear-gradient(135deg, #1a237e, #283593);
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Style spécial pour l'année académique */
+.timetable-header.academic-year {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    font-size: 1.1em;
+    padding: 15px;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+}
+
+.timetable-subheader {
+    background: linear-gradient(135deg, #f5f7fa, #e4e8f0);
+}
+
+.timetable-time-cell {
+    background: linear-gradient(135deg, #f5f7fa, #e4e8f0);
+    font-weight: bold;
+}
+
+.timetable-cell {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* Classes de couleurs pour les cases (couleurs douces) */
+.timetable-cell.rainbow-1 {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    border: 1px solid #90caf9;
+    color: #1976d2;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-2 {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    border: 1px solid #a5d6a7;
+    color: #2e7d32;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-3 {
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    border: 1px solid #ffcc80;
+    color: #f57c00;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-4 {
+    background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+    border: 1px solid #ce93d8;
+    color: #7b1fa2;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-5 {
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+    border: 1px solid #80deea;
+    color: #0097a7;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-6 {
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    border: 1px solid #f48fb1;
+    color: #c2185b;
+    font-weight: 500;
+}
+
+.timetable-cell.rainbow-7 {
+    background: linear-gradient(135deg, #f1f8e9, #dcedc8);
+    border: 1px solid #c5e1a5;
+    color: #689f38;
+    font-weight: 500;
+}
+
+/* Style pour le contenu des cases */
+.timetable-cell .course-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 1.1em;
+}
+
+.timetable-cell .course-info {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* Styles pour le conteneur de l'emploi du temps */
+.timetable-container {
+    margin: 20px 0;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.timetable-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px; /* Largeur minimale pour assurer la lisibilité */
+}
+
+.timetable-table th,
+.timetable-table td {
+    padding: 12px;
+    text-align: center;
+}
+
+/* Animation au survol des cellules */
+.timetable-cell:hover {
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+    z-index: 1;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    filter: brightness(1.1);
+}
+
+/* Style pour le titre de l'emploi du temps */
+.timetable-title {
+    color: #1a237e;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Styles responsifs */
+@media screen and (max-width: 1200px) {
+    .timetable-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .timetable-table th,
+    .timetable-table td {
+        padding: 8px;
+        font-size: 0.9em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .timetable-header.academic-year {
+        font-size: 1em;
+        padding: 10px;
+    }
+    
+    .timetable-table th,
+    .timetable-table td {
+        padding: 6px;
+        font-size: 0.85em;
+    }
+    
+    .timetable-time-cell {
+        font-size: 0.8em;
+    }
+}
+
+/* Style pour le défilement horizontal */
+.timetable-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.timetable-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.timetable-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.timetable-container::-webkit-scrollbar-thumb:hover {
+    background: #555;
+} 

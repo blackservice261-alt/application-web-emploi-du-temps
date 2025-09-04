@@ -1,0 +1,54 @@
+/* Style moderne pour la liste des étudiants */
+.card.shadow {
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(30,41,59,0.10);
+    border: none;
+}
+
+.table thead.thead-dark th {
+    background: linear-gradient(135deg, #2563eb 0%, #36d1c4 100%);
+    color: #fff;
+    border: none;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    transition: background 0.2s;
+}
+.table tbody tr:hover {
+    background: #e3f0fa;
+}
+
+.btn-sm {
+    border-radius: 8px !important;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-info.btn-sm {
+    background: linear-gradient(135deg, #36d1c4 0%, #2563eb 100%);
+    border: none;
+    color: #fff;
+}
+.btn-warning.btn-sm {
+    background: linear-gradient(135deg, #f7971e 0%, #f857a6 100%);
+    border: none;
+    color: #fff;
+}
+.btn-danger.btn-sm {
+    background: linear-gradient(135deg, #ff5858 0%, #7f00ff 100%);
+    border: none;
+    color: #fff;
+}
+.btn-info.btn-sm:hover, .btn-warning.btn-sm:hover, .btn-danger.btn-sm:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px) scale(1.05);
+}
+
+/* Amélioration de la colonne Actions */
+.table td .action-btns {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+} 

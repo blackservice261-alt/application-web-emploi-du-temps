@@ -1,0 +1,2633 @@
+
+AUTOMATIQUE
+1.je veux pouvoir génére a partie du bouton génére en choisisent dans le formulaire qui souvre la promotion et la période de génération afin d'enregistre dans ma base de donnée et remplie les chants emplois de temps 
+MANUEL
+2.je veux atraver mon formulaire d'ajout manuel QUI APARET QUANT JE CLIC DANS UN CHANT DU TABLEAU OU LE COURS EST SENCE ETRE , choisir la période de date et la promotion en fonction de se choir filtre sa me propose les enseignant qui on fournie leur disponibilite pour cette promotion durent cette plage de date puis ensuite le chants cours propose les cours que l'enseignant a prevue dispencer durent cette période
+ 
+3.puis les jours ou l'enseignant est disponible sont caucher avec les plage d'heure associer inci que en dessous de chaque jours les salles disponibles pour cette période qui sont relie chaqu'un a un équipement avec possibilite de choisir autre chose si disponible et s'il n'as pas de salle disponible se jours la un message aucun sera a la place puis les autre jours dons il n'est pas disponible reste grisé
+
+4.enfin en cliquent sur enregistre, la base de donnée emploi de temps se remplie inci que le tableau emploi du temps du temps, pour la modification au clic dans une cellule remplie on doit pouvoir modfifier l'information   
+
+change le style du formulaire dégrise les chants grisé d'ajout qui est sencé aparaitre au clic dans un chants  ou la seance doit etre  dans le tableau de l'emploi de temps   
+
+ENVOYER MOI LA CORRECTION COMPLETE
+
+
+supprimer tout les get en relation ave l'emploi de temps 
+
+L'affichage physique,visuel de du chants enseignant et cours n'est toujours pas a la fis en selection et en saisie comme selui de promotion et les chants ne charge pas les information de la base de donnée des disponibilite fournie enseignant salle et equipement or j'ai déja tout les fichier get nécessaire si sa ne passe toujours pas supprimer tout les fichier get en reletion avec emploi de temps et je vais refaire d'autre manuellement 
+
+
+1.je veux pouvoir générer a partie du bouton généré en choisissent dans le formulaire qui s'ouvre la promotion et la période de génération afin d'enregistre dans ma base de données et remplie les chants emplois de temps 
+MANUEL
+2.je veux a travers mon formulaire d'ajout manuel QUI APARET QUANT JE CLIC DANS UN CHANT DU TABLEAU OU LE COURS EST SENCE ETRE , choisir la période de date et qui grâce à un filtre  afficher la promotion dont la disponibilité a été fournie sur cette plage de date et en fonction de se choir filtre de promotion  sa me propose les enseignant qui on fournit leur disponibilité pour cette promotion durent cette plage de date puis ensuite le chants cours propose les cours que l'enseignant a prévue dispenser durent cette période. Faudrait alors que tous les chants soient à la foire en sélection et en saisie 
+ 
+3.puis les jours ou l'enseignant est disponible qu'il a fournie dans ses disponibilités sont coucher avec les plages d'heure associer in si grâce à un filtre précis une salle disponible à chaque jour coucher lui est attribuer avec les équipements qui vont avec et aussi une possibilité au clic de choisir une autre salle et d'autre équipement avec un mini formulaire qui sort avec des chants en liste déroulent et en saisie.
+
+4.enfin en cliquent sur enregistre, la base de données emploi de temps se remplie in ci que le tableau emploi du temps du temps, pour la modification au clic dans une cellule remplie on doit pouvoir modifier l'information   
+
+ENVOYER MOI LA CORRECTION COMPLETE
+
+
+ok commance a active cette fonctionnalite 
+1.Génération automatique via le bouton "Générer"
+
+2. Formulaire d’ajout manuel avec filtrage dynamique
+
+
+rien aparet au clic sur une cellule et le bouton génere emploits du temps toujours donc associer bien les élément ou si le formilaire génére n'existe pas il faut en crée un dinamique et qui suis ma lagique choix de plage de date puis liste de promotion dispo pendants cette période puis valide declenchements de ma procédure genere emploits du temps 
+
+pareil inspecte mon code tu vera mon formulaire ajouter modifier il faut l'adapter a sa logique aussi cellule clique le chants heure debut et fin se remplie auto puis le chois de la date et le chants promotion enseignents salle liste seux disponible 
+
+pendants cette période et heure le chants équipement lui s'actualiser pluto en fonction de la salle choisir ,
+
+3. Attribution des salles et équipements
+
+4. Enregistrement des séances
+
+5. Modification des séances existantes
+
+
+6. Chargement dynamique de l’emploi du temps
+
+crée tout les fichiers nécessaire alors 
+
+
+sa ne charger pas toujours pas les donnée de la base de donnée dans les chants pour que je selectionne 
+
+voici ma base de donnée et je veux que tu voir mon  Formulaire d’ajout manuel avec filtrage dynamique crée tout les fichiers nécessaire, scripte si il nas pas  
+
+ok assure toi de tout, que sa soit les nom, les id, les datalistes pour voir si tout est bien opérationnel 
+ 
+
+si rien est encore integre integre le et jusqu'a présent mes chants promotion cours et enseignant ne charger pas les informations au niveau de ma base de donnée disponibilite enseignants 
+
+integre vas y
+
+le chants cours n'est toujour pas en saisie et en selection  a la fois et je remarque qu'il ne charge pas les information de la base donnée mes pluto des chause écrire dans le code html pas défaut 
+
+debug@bd_application_web_emplois_du_temps.sql @CONNECTIONBD.php vérifier que ses bien connecter a ma base de donne qua sa ne charger pas les information de ma base de donnée
+
+
+oui je veux que tu corriger se proble me pour chaque fichier toi meme 
+
+
+oui je veux que tu corriger et vois le chants cours il fauts qu'il soit en selection et en saisie et afficher les information charger de ma base de donnée mes je veux que tu te comporte comme un expert baking
+
+je sais pour quoi mes chants de mon formulaire ajouter cours dans emplois de temps ne passe pas parcequ mes fichier get au quelle chaque chants est ratacher ne contiens rien pour pouvoir établie la connection avec ma base de donnée 
+
+voici les fichier vide 
+
+
+oui aplique et il a pour nema: courseName  id:courseList compoprte toit comme un espert en BAKING 
+
+
+je veux que tu implemente ces fonctionnalite nouvelle dans mon projet pour la partie création de l'emplois de temps s'il sa existe remplace ou cree un nouveau, mes je veux que tu te comporte comme un expert baking pour faire ses modification 
+
+refaire le baking pour les chants enseignants et cours dans ajours cours de emplois de temps  pours qu'il liste parfaitements les informations que de la disponibilite applique mes  compoprte toit comme un espert en BAKING pour fait ses modification 
+
+corriger cette ligne de scripte rend la eficasse et simple cas j'ai l'impresions que mes chants ne fonctionne pas comme je le demande en affichents pas filtre les information dans les listes déroulentes qui sont charger directement via ma base de donnée dans la table disponibilite enseignents ou l'enseignants fournie sa disponibilite pour une filliere et le cours qu'il conte faire a quelle période comporte toi comme un expert bakeng et aide moi stpl 
+
+
+j'ai supprimer les scripte présent dans emploi de temps et remplace les pas selui la plus simple et ordonnée ety robuste tout en prenans en compte bien le nom de ma base de donnée dans mon proget et les noms correcte de tout et comporte toi stpl comme un expert BACKEND
+
+noublie pas que le formulaire ajours cours est sencé aparet au clic dans un chants ou via un bouton ajouter un cours
+
+le formulaire qui est si n'afficher toujours pas au clic et aussi meme en apuients sur ajourte voisi ma base de donnée aussi et son fichier de connection 
+
+le formulaire n'aparet pas au clic dans un chants du tableau enploi de temps et le bouton aussi en plus je ne le voir pas mes le juste a cote de selui de généré et le bouton génére pour me permetre de gténere automatiquememt ne passe pas normalement il doit aparetre un mini formulaire qui me permet de choisir la promotion la plage de date et en cliquant sur valider une génération automatique se fait en profite pour vérifier tout mes fichier get si il sont bien en relation avec mes nouveau scripte implemente dans emploi de temps et comporte toi comme un expert backinD,footind pour résoudre ses problème
+
+
+POUR LA G2N2RATION AUTOMATIQUE IL FAUT QUE UN EMPLOI DE TEMPS SOIT CRéE QUANTS JE FINI DE RENSEIGNER LES INFORMATIONs DU MINI FORMULAIRE ET QUE J'apuis sur généré mon tableau afficher l'emplois de temps pas d'éfauts toujours , ma base de donnée est déja opérationnel et structure pour resevoir tout ces type d'implementation et mon chants cours de mon formulaire d'ajour cours manuel ne liste toujours pas les information nessesaire du au filtrage  
+
+comme tu peut le voir le chants cours est le seule a etre toujours en saisie seulement et pour la généraion automatique au clic sur le bouton génére rien ne sa passe 
+
+AUCUNE AMELIORATION CONTACTER VERIFIER QUE LES GET SONT TOUS BIEN OPERATIONNEL ET AUCUNE REACTION QUANTS JE CLIC SUR ENREGISTRE 
+
+
+
+supprimer cette partie qui gère l'indisponibilite et le bouton indisponibilite et vérifier les get et les scripte nécesaire pour corriger le faite que mon chants cours  ne charger toujours pas les données 
+
+
+il faut charger les cours selont l'enseignant seulement et fais que le chants cours afficher les cours enregistre dans ma base de donnée et aucupetoit de génération automatique via le formulaire génére qui aparet quant je clic sur le bouton géneré j'arrive a remplie les chants mes quant j'apuis sur le bouton génére rien se passe et supprimer se luis de disponibilite insi que son formulaire j'en est pas besoin de sa ici 
+
+je veus que le chants cours soit en selection et en saisie j'ai modifier la structure du formulaire  et assure toi qu'il  soi correctement connecte avec la base de donnée afin de charger corectement les donnée et que le chants  cours afficher bien les cours que l'enseignants a fournie qui sont enregistre dans ma table disponibilite enseignants de l'enseignants choisir et pas besoin de grisé s'il n'ya pas de cours fournie pour se enseignants juste un message suffi 
+
+regarde pas exemple les information qui sont enregistre atravers disponibilite enseignants dans ma base de donnée et afficher dans cette liste tout est déja integre il faut juste que tu utilise que les information des disponibilites pours afficher bien les information nécessaire dans les chants pour pouvoir crée les emplois de temps  
+
+base toit sur la structure du chants enseignants et  sa connection a la base donnée pour faire selui de tout cours faus que sa soit idanditique la surement sa affichera la liste pour les cours fournie en base de donnée 
+
+
+pour la génération automaque lorsque je clic sur le bouton génére apres avoir remplie le mini formulaire rien ne se passe le bouton ne passe pas 
+
+vas y je veux le apcht js corriger se qu'il a a coriger pour que je puisse génére un emplois de temps automatiquement et recuilient que les disponibilite enseignants sale etc 
+
+
+
+
+
+PEUT TU METRE MES GET QUI GERE L'afrfichagarge des cours en un seule fichier get ou encore mieu regroupons tout les get pour gere l'emplois de temps  en un seule
+
+non vas y crée un nouveau pour tout regroupe et supprimer les autres 
+
+
+il ya des get qui reste en relation avec l'emploi de temps implemente les tous sens exeptions dans le  seule fichier crée puis supprimer les 
+
+je vois encore des fichier get et d'autre de nom de generete si se sont des doublons que on en a déja supprimer les sinon implemente les avents de les supprimer
+
+maintenans dans le fichier emplois de temps voir les nom de conection ajax pour qu'il prenne maintenans le nom du nouveau fichier globale crée  
+
+COMPORTE TOI COMME UN ESPERE 
+
+
+fait le remplacement automatique stpl
+
+
+j'ai modifier ma base de donnée pour me facilite la création de l'emploi de temps aide moi a adapte sela sens changer la structure et la logique de ma page EMPLOI DE TEMPS et envoyer moi la corection complete pour telecharger 
+
+tu a oublié sa 
+
+
+avec cette nouvelle base de donnée sa maidera CAS j'ai modifier ma base de donnée pour me facilite la création de l'emploi de temps aide moi a adapte sela sens changer
+ la structure et la logique de ma page EMPLOI DE TEMPS METS AJOUR (update) mes scripte de mon fichier emploi de temps et le fichier globale de connection du nom de get
+ emploi temps data 
+
+ok donc supprimer alors génere auto et utilisont pluto l'autre et je veux toujours pouvoir utilise mes PDO cas tout changement risque d'affecte mes autre fichier essayer plutot d'utilise une methode simple pour permetre la génération automatique et l'ajout manuel tout en te comportent comme un esspert  
+
+ma génération automatique ne passe toujours pas et ajouter un cautre bouton ajouter cours  pour affichier l'autre formulaire d'ajour manuelle dma génération automatique ne passe toujours pas et ajouter un cautre bouton ajouter cours  pour affichier l'autre formulaire d'ajour manuelle et qui aparet quant je clic dans un chants 
+
+ma génération automatique ne passe toujours pas et mon chant cours est le seule qui n'est toujours pas en selection et en saisie et en plus et fait pareil pour le chants promotion du fourmulaire génére 
+l'UX D'ajout 
+
+mais le chants promotion ne charger plus les donnée de la table promotion et aussi le formulaire ajour manuelle n'aparet pas au clic , un petit rappel ces en fonction des disponibilite que les seances son crée et remmplie dans l'emplois de temps , le chants promotion est toujours de type selecte change le 
+
+mes formulaire n'aparet plus au clic sur les bouton 
+
+a la validation le tableau doit se remplie aussi de l'année academique et du niveau 
+
+
+
+
+
+Affichage des salles disponibles :
+Ajoutez une fonction pour afficher les salles disponibles dans le modal après la sélection des heures.
+
+Ces modifications devraient résoudre vos problèmes et fournir une interface plus intuitive pour la création manuelle des séances. Le système prendra maintenant en compte :
+
+Le chargement dynamique des cours pour l'enseignant sélectionné
+
+L'affichage et la sélection uniquement des jours où l'enseignant est disponible
+
+La gestion automatique des horaires disponibles
+
+La création des séances avec vérification des salles disponibles
+
+Le rechargement de l'emploi du temps après création
+
+POUR LES SALLES ET EQUIPEMENT IL SONS AFFICHER JUSTE EN DESSOUS DE CHAQUE JOURS AVEC POSSIBILITE DE MODIFIER
+
+
+
+
+ MAINTENANTS TOUT EST OPérationnel comment pourai je l'améliore pour que je puisse en recuperent les disponibilite on puisse crée des seances a des date précisse qui seronts remplies dans un emploi de temps atribuer a une promotion bien précise et aussi crée en fonction des programation des promotion l'emploi de temps des enseignants
+
+
+annalyse ma base de donnée es que je peut maintenans via mon application et mes formulaire que j'ai crée crée l'emploi de temps d'une promotion en programent des seance qui serons remplies dans l'emplois de temps pour cette promotion et- fonction de sa celle de enseignants est crée automatiquement et on puisse visualise tout sela dans mes tableau emploi de temps de mon application 
+
+
+VOICI DONC MA PAGE EMPLOIS DE TEMPS COMMENSONS PAS LA GENERATION AUTOMATIQUE LORSQUE JE CLIC SUR LE BOUTON GENERE UN MINI FORMULAIRE DOIT S'afficher afin de me permetre de choisir la promotion et la période de date afin de génére lemplois de temps en cliquant sur valide  puis mon tableau etudiants afficher l'emplois de temps avec tout les détail nécéssaire dans la table niveau filiere promotion 
+
+pour info ma page php BACKEND sappelle connectionbd.php. les fichiers get que tu vas crée il est mieux que tu les metres tous dans un seule fichier 
+
+
+
+
+appres avoir choisir la promotion et la plage de date , quant j'apuis sur génére le bouton ne réagie pas rien ne se passe il est statique et info le tableau emplois de temps doit prendre en compte lundi a dimanche 
+
+
+APPLIQUE TOUT LES MODIFICATION NECESSAIRE POUR QUE SA PASSE
+
+juste pour info l'emplois de temps 
+
+
+En analysent ma base de donnée dit mois comme une seance sera crée et visualiser dans l'emplois de temps cas dans mon application au niveau de la création automatique j'aimerais lors de la géneration apres avoir choisir la promotion et la plage de date je puisse visualiser d'abort pas défaut l'emplois de temps contenants chaque seance avec nom du cours de l'enseignants et l'équipement associer a la salle puis ses lorsque je clic sur publier que les seances son véritablement crée et disponible de tout visualisation des autre utilisateur
+
+
+l'orsque j'enregistre une sance temporaire dans la table seance temporaire grace a la procdure génre seance sa vérifier les disponibiliter et sa mets la salle indisponible pour une période et heure donnée en seguementent les salle dont la disponibiliter sont présent enregistre pas d'effaut de 00h a 23h59 et rend les segement indisponible pour la date et heure d'itulisation et j'ai l'impression que sa crée ausi des doublons pas exemple le cours du mecredi 2 de 8h a 17h se repete deux foix 
+
+
+
+
+je veux une procédure qui vas s'executer chaque 15 seconde pour d'abord 1.vérifier si une ou les salles mis indisponible  dans disponibilite salle et pareil pour disponibiliter enseignants sont toujours atribuer a une ou des seances dans la table seance ou la table seance temporaire existente pour les meme date et plage  horaire si non rende la salle disponible si la date et l'heure ne sont pas encore passée si ses passée supprimer les disponibilite définitivements sens sauvegarde autres pars  2.vérifier aussi si le statut la seance a changer si sa été mis annuler il faut supprimer la seance définitivement et rédéfini les disponibilite de la salle et de l'enseignents a disponible si la date et l'haure n'es pas passer si la date et l'heure est passée il faut supprimer la disponibilite de la salle et celle de l'enseignants définitivement sens sauvegarde autres parts 3.en cas de seance dons la période est déjat passer avec aucun statut pour dis annuler  il faut seulement transfere la seance passée dans historique seance  tout en la suppriment et disponibilite de la salle concerne dans disponibilite salle archive et disponibilite enseignents dans disponibilite enseignents archive et précisent comme statut éffectuer 
+
+il faut sauvegarde dans la table historique seance les seance annuler seulement en précisent le statut pour les disponibilite comme je les dit si la date et l'heure est passe il faut les supprimer définitivement sinon changer les indisponibilite pas disponibilite et tu a faire les contrainte de vérification dans la table seance il faut vérifier dans les deux table seance et seance temporaire cas on ne sais j'amais une salle et un enseignants peut etre attribuer dans une seance temporeire et pas encore publier donc il faut prendre en compte ses deux cas de fugure 
+
+
+
+
+
+
+
+
+
+
+PROCEDURE POUR GERE LACTUALISATION DES DISPONIBILITE 
+********************************************************************
+***********************************************************************
+*****************************************************************
+**************************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////////////////
+DELIMITER $$
+
+DROP PROCEDURE IF EXISTS `verifier_et_nettoyer_disponibilites`$$
+CREATE PROCEDURE `verifier_et_nettoyer_disponibilites`()
+BEGIN
+    DECLARE v_now DATETIME DEFAULT NOW();
+    DECLARE v_date_actuelle DATE DEFAULT CURDATE();
+    DECLARE v_heure_actuelle TIME DEFAULT CURTIME();
+    DECLARE v_count INT DEFAULT 0;
+    
+    -- 1. Vérification et mise à jour des disponibilités pour les nouvelles séances
+    -- 1.1 Pour les salles dans seance
+    UPDATE disponibilite_slt ds
+    JOIN seance s ON ds.idSL = s.idSL 
+        AND ds.dateDSPSLT = s.dateSeance
+        AND ds.heureDebutDSPSLT <= s.heureFinSeance
+        AND ds.heureFinDSPSLT >= s.heureDebutSeance
+    SET ds.statutDSPSLT = 'indisponible',
+        ds.idSeance = s.idSeance
+    WHERE ds.statutDSPSLT = 'disponible'
+    AND s.statutSeance != 'annulée';
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('maj_salles_indisponibles', CONCAT(v_count, ' salles (seance) marquées indisponibles'));
+    END IF;
+    
+    -- 1.2 Pour les enseignants dans seance
+    UPDATE disponibilite_es de
+    JOIN seance s ON de.idES = s.idES
+        AND de.dateDSPES = s.dateSeance
+        AND de.heureDebutDSPES <= s.heureFinSeance
+        AND de.heureFinDSPES >= s.heureDebutSeance
+    SET de.statutDSPES = 'indisponible'
+    WHERE de.statutDSPES = 'disponible'
+    AND s.statutSeance != 'annulée';
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('maj_enseignants_indisponibles', CONCAT(v_count, ' enseignants (seance) marqués indisponibles'));
+    END IF;
+    
+    -- 1.3 Pour les salles dans seance_temporaire
+    UPDATE disponibilite_slt ds
+    JOIN seance_temporaire st ON ds.idSL = st.idSL 
+        AND ds.dateDSPSLT = st.dateSeance
+        AND ds.heureDebutDSPSLT <= st.heureFinSeance
+        AND ds.heureFinDSPSLT >= st.heureDebutSeance
+    SET ds.statutDSPSLT = 'indisponible',
+        ds.idSeance = st.idTempSeance
+    WHERE ds.statutDSPSLT = 'disponible'
+    AND st.statutSeance != 'annulée';
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('maj_salles_temp_indisponibles', CONCAT(v_count, ' salles (temp) marquées indisponibles'));
+    END IF;
+    
+    -- 1.4 Pour les enseignants dans seance_temporaire
+    UPDATE disponibilite_es de
+    JOIN seance_temporaire st ON de.idES = st.idES
+        AND de.dateDSPES = st.dateSeance
+        AND de.heureDebutDSPES <= st.heureFinSeance
+        AND de.heureFinDSPES >= st.heureDebutSeance
+    SET de.statutDSPES = 'indisponible'
+    WHERE de.statutDSPES = 'disponible'
+    AND st.statutSeance != 'annulée';
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('maj_enseignants_temp_indisponibles', CONCAT(v_count, ' enseignants (temp) marqués indisponibles'));
+    END IF;
+    
+    -- 2. Vérification des salles indisponibles sans séance correspondante
+    -- 2.1 Pour les dates/heures futures : rendre disponible
+    UPDATE disponibilite_slt ds
+    LEFT JOIN seance s ON ds.idSeance = s.idSeance
+    LEFT JOIN seance_temporaire st ON ds.idSeance = st.idTempSeance
+    SET ds.statutDSPSLT = 'disponible',
+        ds.idSeance = NULL
+    WHERE ds.statutDSPSLT = 'indisponible'
+    AND (s.idSeance IS NULL AND st.idTempSeance IS NULL)
+    AND (
+        (ds.dateDSPSLT > v_date_actuelle) OR
+        (ds.dateDSPSLT = v_date_actuelle AND ds.heureFinDSPSLT > v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('nettoyage_salles', CONCAT(v_count, ' salles rendues disponibles (futur)'));
+    END IF;
+    
+    -- 2.2 Pour les dates/heures passées : suppression définitive
+    DELETE ds FROM disponibilite_slt ds
+    LEFT JOIN seance s ON ds.idSeance = s.idSeance
+    LEFT JOIN seance_temporaire st ON ds.idSeance = st.idTempSeance
+    WHERE ds.statutDSPSLT = 'indisponible'
+    AND (s.idSeance IS NULL AND st.idTempSeance IS NULL)
+    AND (
+        (ds.dateDSPSLT < v_date_actuelle) OR
+        (ds.dateDSPSLT = v_date_actuelle AND ds.heureFinDSPSLT <= v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('suppression_salles', CONCAT(v_count, ' disponibilités salles passées supprimées'));
+    END IF;
+    
+    -- 3. Vérification des enseignants indisponibles sans séance correspondante
+    -- 3.1 Pour les dates/heures futures : rendre disponible
+    UPDATE disponibilite_es de
+    LEFT JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    LEFT JOIN seance_temporaire st ON de.idES = st.idES 
+        AND de.dateDSPES = st.dateSeance 
+        AND de.heureDebutDSPES = st.heureDebutSeance 
+        AND de.heureFinDSPES = st.heureFinSeance
+    SET de.statutDSPES = 'disponible'
+    WHERE de.statutDSPES = 'indisponible'
+    AND (s.idSeance IS NULL AND st.idTempSeance IS NULL)
+    AND (
+        (de.dateDSPES > v_date_actuelle) OR
+        (de.dateDSPES = v_date_actuelle AND de.heureFinDSPES > v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('nettoyage_enseignants', CONCAT(v_count, ' enseignants rendus disponibles (futur)'));
+    END IF;
+    
+    -- 3.2 Pour les dates/heures passées : suppression définitive
+    DELETE de FROM disponibilite_es de
+    LEFT JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    LEFT JOIN seance_temporaire st ON de.idES = st.idES 
+        AND de.dateDSPES = st.dateSeance 
+        AND de.heureDebutDSPES = st.heureDebutSeance 
+        AND de.heureFinDSPES = st.heureFinSeance
+    WHERE de.statutDSPES = 'indisponible'
+    AND (s.idSeance IS NULL AND st.idTempSeance IS NULL)
+    AND (
+        (de.dateDSPES < v_date_actuelle) OR
+        (de.dateDSPES = v_date_actuelle AND de.heureFinDSPES <= v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('suppression_enseignants', CONCAT(v_count, ' disponibilités enseignants passées supprimées'));
+    END IF;
+    
+    -- 4. Gestion des séances annulées
+    -- 4.1 Pour les dates/heures futures : supprimer définitivement sans archivage
+    -- D'abord rendre les salles et enseignants disponibles
+    UPDATE disponibilite_slt ds
+    JOIN seance s ON ds.idSeance = s.idSeance
+    SET ds.statutDSPSLT = 'disponible',
+        ds.idSeance = NULL
+    WHERE s.statutSeance = 'annulée'
+    AND (
+        (s.dateSeance > v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance > v_heure_actuelle)
+    );
+    
+    UPDATE disponibilite_es de
+    JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    SET de.statutDSPES = 'disponible'
+    WHERE s.statutSeance = 'annulée'
+    AND (
+        (s.dateSeance > v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance > v_heure_actuelle)
+    );
+    
+    -- Puis supprimer les séances annulées futures
+    DELETE FROM seance 
+    WHERE statutSeance = 'annulée'
+    AND (
+        (dateSeance > v_date_actuelle) OR
+        (dateSeance = v_date_actuelle AND heureFinSeance > v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('suppression_annulations_futures', CONCAT(v_count, ' séances annulées futures supprimées'));
+    END IF;
+    
+    -- 4.2 Pour les séances annulées passées : archiver puis supprimer définitivement
+    INSERT INTO historique_seances (
+        idSeance, dateSeance, heureDebut, heureFin, 
+        idCR, idES, idPM, idSL, statut, etatEquipement, raison_annulation
+    )
+    SELECT 
+        s.idSeance, s.dateSeance, s.heureDebutSeance, s.heureFinSeance,
+        s.idCR, s.idES, s.idPM, s.idSL, 'annulée', s.etatEquipement, s.raison_annulation
+    FROM seance s
+    WHERE s.statutSeance = 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- Supprimer les disponibilités associées
+    DELETE ds FROM disponibilite_slt ds
+    JOIN seance s ON ds.idSeance = s.idSeance
+    WHERE s.statutSeance = 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    DELETE de FROM disponibilite_es de
+    JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    WHERE s.statutSeance = 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- Supprimer les séances annulées passées
+    DELETE FROM seance 
+    WHERE statutSeance = 'annulée'
+    AND (
+        (dateSeance < v_date_actuelle) OR
+        (dateSeance = v_date_actuelle AND heureFinSeance <= v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('archivage_annulations_passees', CONCAT(v_count, ' séances annulées passées archivées et supprimées'));
+    END IF;
+    
+    -- 5. Gestion des séances passées NON ANNULÉES (archive puis supprime)
+    -- 5.1 Archiver d'abord les séances passées non annulées avec statut 'effectuée'
+    INSERT INTO historique_seances (
+        idSeance, dateSeance, heureDebut, heureFin, 
+        idCR, idES, idPM, idSL, statut, etatEquipement
+    )
+    SELECT 
+        s.idSeance, s.dateSeance, s.heureDebutSeance, s.heureFinSeance,
+        s.idCR, s.idES, s.idPM, s.idSL, 
+        'effectuée',
+        s.etatEquipement
+    FROM seance s
+    WHERE s.statutSeance != 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- 5.2 Archiver les disponibilités enseignants pour ces séances passées non annulées
+    INSERT INTO disponibilite_es_archive
+    SELECT de.*, 'archivage_seance_passee', v_now
+    FROM disponibilite_es de
+    JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    WHERE s.statutSeance != 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- 5.3 Supprimer les disponibilités salles associées (pas d'archivage)
+    DELETE ds FROM disponibilite_slt ds
+    JOIN seance s ON ds.idSeance = s.idSeance
+    WHERE s.statutSeance != 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- 5.4 Supprimer les disponibilités enseignants associées (déjà archivées)
+    DELETE de FROM disponibilite_es de
+    JOIN seance s ON de.idES = s.idES 
+        AND de.dateDSPES = s.dateSeance 
+        AND de.heureDebutDSPES = s.heureDebutSeance 
+        AND de.heureFinDSPES = s.heureFinSeance
+    WHERE s.statutSeance != 'annulée'
+    AND (
+        (s.dateSeance < v_date_actuelle) OR
+        (s.dateSeance = v_date_actuelle AND s.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- 5.5 Enfin, supprimer ces séances passées non annulées
+    DELETE FROM seance 
+    WHERE statutSeance != 'annulée'
+    AND (
+        (dateSeance < v_date_actuelle) OR
+        (dateSeance = v_date_actuelle AND heureFinSeance <= v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('archivage_seances_passees', CONCAT(v_count, ' séances passées non annulées archivées et nettoyées'));
+    END IF;
+    
+    -- 6. Nettoyage des séances temporaires passées
+    -- 6.1 D'abord supprimer les disponibilités associées
+    DELETE ds FROM disponibilite_slt ds
+    JOIN seance_temporaire st ON ds.idSeance = st.idTempSeance
+    WHERE (
+        (st.dateSeance < v_date_actuelle) OR
+        (st.dateSeance = v_date_actuelle AND st.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    DELETE de FROM disponibilite_es de
+    JOIN seance_temporaire st ON de.idES = st.idES 
+        AND de.dateDSPES = st.dateSeance 
+        AND de.heureDebutDSPES = st.heureDebutSeance 
+        AND de.heureFinDSPES = st.heureFinSeance
+    WHERE (
+        (st.dateSeance < v_date_actuelle) OR
+        (st.dateSeance = v_date_actuelle AND st.heureFinSeance <= v_heure_actuelle)
+    );
+    
+    -- 6.2 Puis supprimer les séances temporaires passées
+    DELETE FROM seance_temporaire 
+    WHERE (
+        (dateSeance < v_date_actuelle) OR
+        (dateSeance = v_date_actuelle AND heureFinSeance <= v_heure_actuelle)
+    );
+    
+    SET v_count = ROW_COUNT();
+    IF v_count > 0 THEN
+        INSERT INTO log_operations (action, details) 
+        VALUES ('nettoyage_temporaires_passees', CONCAT(v_count, ' séances temporaires passées supprimées'));
+    END IF;
+    
+    -- Log de fin
+    INSERT INTO log_operations (action, details) 
+    VALUES ('fin_nettoyage', 'Procédure de nettoyage terminée avec succès');
+END$$
+
+DELIMITER ;
+
+*//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+DELIMITER $$
+
+DROP EVENT IF EXISTS `event_nettoyage_periodique`$$
+CREATE EVENT `event_nettoyage_periodique`
+ON SCHEDULE EVERY 15 SECOND
+STARTS CURRENT_TIMESTAMP
+ON COMPLETION PRESERVE
+ENABLE
+DO
+BEGIN
+    CALL verifier_et_nettoyer_disponibilites();
+END$$
+
+DELIMITER ;
+
+//////////////////////////////*///////////////************/////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+
+AVEC CETTE NOUVELLE BASE DE DONNée j'aimerais via mes procédure déclencher crée des seance que atrevers d'abord la table seance temporaire je pourais visualiser dans mon tableaux emploits de temps biens disposer au jours et heure corespondants  et modifier ou supprimer les détail de cette seance en cliquent dans la selule dans la quelle est ou ajouter une seance dans une celule vide et tous sa via un formulaire en remplisent tout les chants nécessaire qui donnerons biensur les enseignants et salle disponible . avents d'apuis sur le bouton publier qui vas me permetre de publier la promotion dons je viens de crée et qui est dans le tableaux emploit de temps en question les seance serons publier afin d'etre disponible dans la table seance et il faudras me permetre de visualise a la foits les seance de la table seance et fesans une recherche ou se dans temporaires nom publier bien remplie dans le tableaux emploits du temps avec toujours les possibilite d'ajout de modification et de
+suppretion .
+VOICI DONC MA PAGE EMPLOIS DE TEMPS COMMENSONS PAS LA GENERATION AUTOMATIQUE LORSQUE JE CLIC SUR LE BOUTON GENERE UN MINI FORMULAIRE DOIT S'afficher afin de me permetre de choisir la promotion et la période de date afin de génére lemplois de temps en cliquant sur valide  puis mon tableau afficher l'emplois de temps avec tout les détail nécéssaire dans la table niveau filiere promotion 
+les nom de mes procédures les voisi donc l'objectif globale est de recupere les info promotoin plage de date et déclancher la procédure avec ces parametre qui vas s'execute pour crée les seance temporaire dans sa table seance temporaire que je vais visualiser d'abords et modifier ou supprimer une seance si je veux , avents de publier et révisualise celle publier puisse que elle sera dans la table seance avec toujours comme possibilite de modifier ou supprimer des seances il faut que pour l'affichage les seances soit bien dans la plage de d(heure corespondants et le jours donc je veux garde ma structure de mon tableaux emplois de temps
+- generer_emplois_du_temps : genere les seances temporaires a partir des disponibilites.-
+ publier_seances : valide les seances temporaires pour les publier dans la table seance.
+
+
+je veux que a l'ouverture de mon formulaire mes chants soit recharger avec les info de ma base de donnée et nom avec des exemples donne dans option 
+
+
+
+je veux que pour l'ajour comme pour la modification les information via le formulaire contenue dans le chant cours et le chants promotion soit charger depuis la table disponibilite es avec contrinte la date et plage heure définire sa recupere que les informations dons la disponibilite es qui a pour statut disponible et afficher dans les chants pareil pour le chants salle sa recupere que les salles disponible pour cette date et plage d'heure ou on a caucher et un careaus qui afficher l'équipement relie a cette salle choisir  pas besoins dans mon formulaire ajours ou modification du chants jours semaine avec tout les jours et plage d'heure juste un chants date et un chants heure debut et heure fin qui se remplie automatiquement en fonction de ou on a cliquer sens possibilite de modifier le chants date et plage d'heure heuredebut heurefin si possible utilisont une methode php pour charge les donne cas ces plus efficace 
+
+En Réalite quant tu doit charger les donné de ma base de donnée a ici fait le plutot n recuoperends l'id cas ses l'id que jais établiz le déclenchements des procédures certe pour une experience  utilisateur parfait ses le nom qui lui est afficher mes en bas ces l'id qui est prioritaire
+et vue que je veux charge les informations dans mes dataliste de mes formulaire dirctements da mes table disponibilite si rien afficher dans les data liste ces que pour cette periode date et plage d'heure ou on a cliquer
+na pas d'info a donneer et regarde bien l'orthographe de mes elements de ma base de donnée
+
+
+JE VEUX QUE TU ADAPTE SA A MON FORMULAIRE qui au clic dans une cellule aparet QUI ES A LA FOIR POUR L'AJOUT ET LA MODIFICATION 
+
+
+oui vas y faire le nessesaire pour que sa passe et noublie pas de vérifier dans mes code de ma page emploits du temps si les nom coresponde a se de ma base de donnée si sa coresponds pas corige sa 
+
+okvas y fait le et pour les chants rechercher vérifier aussi leur nom et id et corriger 
+
+a tu fait pour le formulaire d'ajout 
+
+et le formulaire pour la génération qui aparet quant je clic sur génére auto afin de choisir la plage de date et les promotion disponible pour cette plage de date se remplie dans le data liste et je choisir puis en cliquent sur génére sa execute ma procédure qui me permet de crée des seance temporaire
+
+le bouton génére auto n'es pas actif quant je clic mon mini formulaire de génération n'apparet pas 
+
+
+quant je valide rien ne se passe sa ne lense pas ma procédure 
+
+il faut que l'emploi de temps afficher effectivement dans les cellule du tableau les seance après la génération et aussi après la publication don vérifier si l'api recupere bien les donnée via mon formulaire et execute ma procédure et aussi pour l'autre procédure de publication
+voici leur nom:
+- generer_emplois_du_temps : genere les seances temporaires a partir des disponibilites.-
+ publier_seances : valide les seances temporaires pour les publier dans la table seance.
+
+il faut bien vérifier que l'api envoyer bien les donnée a ma procédure
+
+voici a quoi resemble ma procédure quent je lence directement dans ma base de donnée et sa passe
+
+sa génére mes la page le tableaux emploits de temps ne ses pas remplie des information que je vien de genere et le chants de recherche coté promotion ne passe pas je nes que des mots comme undefin a l'interieure 
+
+
+le message de forma de date incorecte aparet TOUJOURS OR SA PASSE JE VEUX QUE TU CHANGER LE FORMA D'afficharge de message je veux que sa soit proffetionel 
+
+
+
+
+
+
+
+
+
+je veux que tu reconstruit mon tableau emploit du temps comme sur l'image la il ne restera plus que après génération remplie les cellule corespondants avec les information de la seance en fonction de sa date jours et plage d'heure et la si je veux 
+je pourais faire l'ajout manuel si je veux en cliquants sur une cellule et renseigner les information a entre via mon formulaire la cellule pause de jeune n'es pa clicabe seule les sellule ou les seance doit etre date et heure doit etre cliquabe
+et pour la partie qui est en aux année academique niveaux et semaine tu peut recupere ses donnée via la tables emploits du temps de ma base de donnée vue que les seance pour une promotion donnée sur la meme plage de date on la meme id emploits du temps 
+
+je veux pas génére dynamiquement le tableaux emploits de temps je veux qu'il soit déja physiquements présent 
+
+je veux que sa soit pareil comme sur la photo cas quants une seance est programer c'est soit de 8h a 12h15 ou 13h15 a 17h00 ou 17h30 a 23h00 avec une longue pause de 12h15 a 13h15 et deux petite pause 10h 10h15 15h30 15h30
+
+pas besoin de faire les petits pause sur une longue ligne vue que l'heure de petite pause de 10h a 10h15 se trouve entre 8h et 12h15 il faut juste le metre entre eu au milieux et metre dans la meme case que la petite pause le pause pareil pour la pause de 15h15 a 15h30
+
+je veux se meme modele ou les heure on une celule qui dis 8h 9h
+9h 10h un suite de suite avec une large cellule qui couvre ces plage d'heure jusqua 12h15 pareil pour se de l'apres midi 
+
+
+ok vas y et les heure de 8h a 12h15 on la meme ligne il faut fusionne leurs colone ou les seances doive se trouver cas quants une seance est programer c'est soit de 8h a 12h15 ou 13h15 a 17h00 ou 17h30 a 23h00
+
+et pous les petite pause pas besoin de faire de ligne pour eu il faut juste metre dans la colone ou il sont pause 
+seule la grande pause est sur une seule ligne 
+
+rend les cases un peut plus grande cas il vas contenir beaucoup d'information 
+
+180px pas défaut et il s'a	grandire si nécessaire si il yas beaucou d'info
+
+
+maintenans faudrais au clique le formulaire aparet et une icone de plus a l'interieur des cellule qui son vide 
+*
+le formulaire n'aparet toujours pas aux clique et les cellule son trop petite en largueur et je vois pas l'es icone + dans les sellule et utilisons la couleur orange vert et blanc poour le style de ma page comporte toi comme un espert en backend et footing pour applique le nessesaire 
+
+OUI edite mon fichier et les fichiers sencer permetre que tout soit opérationnel
+
+continue et le formulaire qui ses d'ajout et de modification a la foire il ya une partie jours de la semaine enleve le cas j'ai juste besoin d'un seule chants date et la plage d'heure debut et fin se remplie seule selons la sellule ou j'ai cliquer et du chants promotion , enseignants , salle et equipement qui se remplie en fonction de la selection de la salle et mes chants n'afficher 
+que les information disponible a cette date précise et l'orsque je vais enregistre sa crée une seance pour la promotion dans la table seance et il faudrais que la meme promotion a la date choisir qui se trouve dans la meme semaine est la meme idemploi de temps l'orsque la seance se crée il faut remplie les information dans la table emploits du temps et on remplie les information du haut semaine du avec les information de la table emploi du temps relie a la promotion que l'on a crée 
+tu peut annalyse mes composents de ma base de donnée tu veras les tables concernée afin de appliquer mes demande corectement
+
+tout et comporte toit comme un expert bakenD et FootinD et VOISI MA BASE DE DONNée
+
+j'ai des erreur et la seance est crée dans la table seance temporaire d'abord
+
+aplique et faire le néssesaire pour que sa passe
+
+faudrais
+
+
+le formulaire n'aparet toujours au clic dans une cellule et peut tu metre du style au niveaux de mes colone heure et jours et fait de sorte que les bordure du tableau soit bien visible et le chants recherche qui était en haut qui met permetait de recherche et afficher les seance d'une promotion pas plage de date soit dans seance temporaire (temporaire) ou seance (publier) n'y est plus 
+et les partie annee academie et niveau tu a fait des doublons supprimer 1 et es que pour l'ajout d'une seance ses bien dans la table seance temporaire quelle sont envoyer ?
+
+dabord mon formulaire d'ajout et de modification n'aparet toujours pas au clic dans une cellule. Ensuite mes seance publier son dans la table seance et seu non publier son dans ma table seance temporaire faudrais permetre que l'orsque je faire la recherche ma page se rafrechie sen s'actualiser et vérifier bien les nom et structure de mes tales de sorte que tu ne te trompe pas de nom
+et que le bouton recherche est une animation et agrandir mes celule ou les seance doit etre je veux que tu metre des couleur aproprier au niveaus des ligne jours et colonne heure 
+
+oui applique je veux mes il ne faut pas  changer le faite que mon bouton auto me permet d'ouvrire mon formulaire de génération et celui de publier de envoyer mes information contenue dans mon tableau emploits de temps qui sons des seance crée dans la table seance temporaire vers ma table seance et je remarque que aucun style (couleur) na été applique oncore dans mes ligne jours et colonne heure  
+il faut changer la couleur de la ligne pause dejeune reduis la ligne et agrandire moi les cellule des heure et ou les seance doit etre 
+
+les bordure des cellule sont trop épait sa doit etre fine et reduire la cellule pause et utilise une autre couleur que le rouge et quants je clique mon formulaire d'ajout n'aparet toujours pas inspecte mon fichier emploi du temps 
+tu vera mon formulaire ajout et pourquoi il n'aparet toujours pas clic et aussi encore la recherche ne passe pas bien or j'ais bien des seance présent pas exemple dans ma table seance 
+pour la peine j'ai crée des procédure pour aller plus vite et que sa soit efficasse donc implemente cette nouvelle maniere mes tout en cardent ma logique de ma page actuel des formulaire etc donc voisi 
+rechercher_seances_promotion  ,ajouter_seance, modifier_seance, supprimer_seance je veux utiliser ces troit procédures qui vonts me permete de visualiser , ajouter , modifier , supprimer une seance que se soit temporaire ou définitive via ma page web  d'emploit de temps
+Voici comment intégrer ces 4 procédures principales dans votre application web pour une gestion complète des séances (temporaires et définitives) :
+
+1. rechercher_seances_promotion - Visualisation
+Utilisation :
+
+Charger l'emploi du temps initial
+
+Filtrer les séances par date/promotion
+
+Implémentation frontend :
+
+javascript
+// Fonction pour charger les séances
+async function loadSeances(p_idPM, dateDebut, dateFin, typeSeance = 'tous') {
+  const response = await fetch('/api/seances', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      idPM: p_idPM,
+      date_debut: dateDebut,
+      date_fin: dateFin,
+      type_seance: typeSeance
+    })
+  });
+  return await response.json();
+}
+
+// Exemple d'utilisation
+const seances = await loadSeances(1, '2025-07-01', '2025-07-31', 'tous');
+Backend (exemple Node.js) :
+
+javascript
+app.post('/api/seances', async (req, res) => {
+  const { idPM, date_debut, date_fin, type_seance } = req.body;
+  
+  pool.query('CALL rechercher_seances_promotion(?, ?, ?, ?)', 
+    [idPM, date_debut, date_fin, type_seance],
+    (error, results) => {
+      if (error) throw error;
+      res.json(results[0]); // Retourne les séances
+    }
+  );
+});
+2. ajouter_seance - Création
+Formulaire frontend :
+
+html
+<form id="addSeanceForm">
+  <select name="type" required>
+    <option value="temporaire">Temporaire</option>
+    <option value="definitive">Définitive</option>
+  </select>
+  
+  <input type="date" name="date" required>
+  <input type="time" name="heure_debut" required>
+  <input type="time" name="heure_fin" required>
+  
+  <!-- Champs pour idPM, idCR, idES, idSL -->
+  <button type="submit">Ajouter</button>
+</form>
+
+<script>
+document.getElementById('addSeanceForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const formData = Object.fromEntries(new FormData(e.target));
+  
+  const response = await fetch('/api/seances/add', {
+    method: 'POST',
+    body: JSON.stringify(formData)
+  });
+  
+  const result = await response.json();
+  if(result.success) {
+    alert('Séance ajoutée!');
+    refreshCalendar(); // Recharger l'affichage
+  }
+});
+</script>
+Backend :
+
+javascript
+app.post('/api/seances/add', async (req, res) => {
+  const { type, date, heure_debut, heure_fin, idPM, idCR, idES, idSL } = req.body;
+  
+  pool.query('CALL ajouter_seance(?, ?, ?, ?, ?, ?, ?, @id, @msg)', 
+    [type, idPM, idCR, idES, idSL, date, heure_debut, heure_fin],
+    (error, results) => {
+      if (error) return res.status(500).json({error});
+      
+      // Récupérer les variables OUT
+      pool.query('SELECT @id as id, @msg as message', (err, out) => {
+        if(out[0].id) {
+          res.json({success: true, id: out[0].id});
+        } else {
+          res.status(400).json({error: out[0].message});
+        }
+      });
+    }
+  );
+});
+3. modifier_seance - Édition
+Implémentation :
+
+javascript
+async function updateSeance(id, type, newData) {
+  const response = await fetch(`/api/seances/${id}`, {
+    method: 'PUT',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({type, ...newData})
+  });
+  return await response.json();
+}
+
+// Exemple d'utilisation
+const result = await updateSeance(123, 'temporaire', {
+  date: '2025-07-15',
+  heure_debut: '09:00',
+  heure_fin: '11:00',
+  idSL: 5
+});
+Backend :
+
+javascript
+app.put('/api/seances/:id', (req, res) => {
+  const { type, date, heure_debut, heure_fin, idCR, idES, idSL, statut } = req.body;
+  
+  pool.query('CALL modifier_seance(?, ?, ?, ?, ?, ?, ?, ?, @msg)', 
+    [req.params.id, type, idCR, idES, idSL, date, heure_debut, heure_fin, statut],
+    (error) => {
+      if (error) return res.status(500).json({error});
+      
+      pool.query('SELECT @msg as message', (err, out) => {
+        res.json({message: out[0].message});
+      });
+    }
+  );
+});
+4. supprimer_seance - Suppression
+Implémentation frontend :
+
+javascript
+async function deleteSeance(id, type) {
+  if(!confirm('Confirmer la suppression ?')) return;
+  
+  const response = await fetch(`/api/seances/${id}`, {
+    method: 'DELETE',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({type})
+  });
+  
+  const result = await response.json();
+  if(result.success) refreshCalendar();
+}
+Backend :
+
+javascript
+app.delete('/api/seances/:id', (req, res) => {
+  const { type } = req.body;
+  
+  pool.query('CALL supprimer_seance(?, ?, @msg)', 
+    [req.params.id, type],
+    (error) => {
+      if (error) return res.status(500).json({error});
+      
+      pool.query('SELECT @msg as message', (err, out) => {
+        res.json({success: true, message: out[0].message});
+      });
+    }
+  );
+});
+Intégration avec FullCalendar (exemple)
+javascript
+document.addEventListener('DOMContentLoaded', function() {
+  const calendarEl = document.getElementById('calendar');
+  const calendar = new FullCalendar.Calendar(calendarEl, {
+    initialView: 'timeGridWeek',
+    events: async function(fetchInfo, successCallback) {
+      const seances = await loadSeances(1, fetchInfo.startStr, fetchInfo.endStr);
+      successCallback(seances.map(s => ({
+        id: s.id_seance,
+        title: `${s.nom_cours} (${s.nom_enseignant})`,
+        start: `${s.date_seance}T${s.heure_debut}`,
+        end: `${s.date_seance}T${s.heure_fin}`,
+        backgroundColor: s.type_seance === 'temporaire' ? '#E6E6FA' : '#CCFFCC',
+        extendedProps: s
+      })));
+    },
+    eventClick: function(info) {
+      openEditModal(info.event);
+    }
+  });
+  calendar.render();
+});
+Points clés à retenir :
+Gestion des erreurs : Toutes les procédures retournent des messages d'erreur explicites
+
+Séparation temporaire/définitive : Le paramètre type est crucial
+
+Synchronisation : Après chaque modification, rafraîchir l'affichage
+
+UX :
+
+Feedback immédiat pour chaque action
+
+Confirmation pour les suppressions
+
+Affichage différencié des séances temporaires/définitives
+
+Cette architecture permet une intégration transparente avec votre interface tout en maintenant l'intégrité des données grâce aux procédures stockées.
+
+
+
+resaie le supretion et mes table qui me permete de recupere les disponibilite sont table disponibilite es et disponibilite sl regarde le fichier sql de ma base de donnée
+
+
+
+clic sur un chants vide formulaire d'ajout manuel déja présent dans mon code , cellule remplie clic proposition de reponse modification ou supresion voila comment je veux que soit 
+
+
+
+voisi la ou se trouve mon formulaire que in est sence utiliser pour l'ajout et la modification
+
+vas y implemente tout le nécesaire pour que sa passe comporte toit comme un espert tu peut meme consulte ma base de donnée present en forma sql dans mon fichier pour avoir tout les information néssesaire
+
+il faut bien voire pour la recherche si elle exicute bien ma procédure je choisir la promotoin la plage de date et le type dans ma base de donnée les information envoyer sont se sur la photo et faudrais me permetre de renseigner la date d'abort dans mon formulaire si je veux faire un ajout donc date sera le premier chants de mon formlaire 
+en allent du haut vers le bat biensur plage d'heure deuxieme promotion 3 eme ebseignants 4 puis salle 5eme et équipement en dernier 
+
+(définitive ou temporaire )
+
+filtre selon la date et la plage d'heure choisir et aficher que les info disponible a cette période et heure 
+la plage hauraire ne doit pas pouvoir etre edite et si il n'ya rien de disponible a cette date et plage d'heure me le dit 
+
+
+pour le formulaire d'ajout et de modification si il ya rien de disponible a cette période pour cette plage d'heure un message doit etre mis dans les chants pour me dire qu'il n'ya rien de disponible et la recherche de seance définitive ou temporaire en recuperent l'id la plage de date et le type qui est soit définitive ou temporaire regarde dans ma base de donnée et tu vera comment macher ma procédure rechercher_seances_promotion 
+
+mon formulaire de generation auto ne s'afficher plus    
+
+
+fait l'ajax puis implemente le de mon fichier emploits de tu temps de sorte que je puisse faire tout les opération demande
+
+a tu réglé la partie affichager après génération pubiblication ou rechercher de seance publier ou temporaire es que après ajours ou modification ou encore suppretion ma page est actualiser pour que je puisse visualiser es que l'orsque les information afficher si il son ici des seance temporaire 'la table temporaire via ma procédure) 
+je pourais aporte des corective que si cette table pareil si se sont des info publier (de la table seance qui afficher grace aussi a une procédure) pouraije fait pareil                                                            
+
+
+les seance on été génére mes le message de success on pourais le rendre plus profotionnel au lieux d'une alerte et le bouton valide doit etre anime , mes le seule soucis est le rafrechisement des donnée normalement quants je viens de génére pas defaut se sont des seance temporaire vue qu'il sont d'ant la table seance temporaire donc vérifier bien les id et nom de recuperation pour voire si il coresponds aux donnée 
+que lonts doit envoyer a ma procédure voici le code de ma procédure 
+DELIMITER $$
+
+DROP PROCEDURE IF EXISTS `get_emploi_du_temps_promotion`$$
+CREATE PROCEDURE `get_emploi_du_temps_promotion`(
+    IN p_idPM INT,
+    IN p_date_debut DATE,
+    IN p_date_fin DATE
+)
+BEGIN
+    -- Si les dates ne sont pas fournies, on prend la semaine courante
+    IF p_date_debut IS NULL OR p_date_fin IS NULL THEN
+        SET p_date_debut = DATE_SUB(CURDATE(), INTERVAL WEEKDAY(CURDATE()) DAY);
+        SET p_date_fin = DATE_ADD(p_date_debut, INTERVAL 6 DAY);
+    END IF;
+    
+    -- Création d'une table temporaire pour les résultats
+    DROP TEMPORARY TABLE IF EXISTS temp_emploi_du_temps;
+    CREATE TEMPORARY TABLE temp_emploi_du_temps (
+        idSeance INT,
+        idTempSeance INT,
+        type_seance ENUM('définitive', 'temporaire'),
+        idCR INT,
+        nomCR VARCHAR(100),
+        idES INT,
+        nomES VARCHAR(200),
+        idSL INT,
+        nomSL VARCHAR(200),
+        dateSeance DATE,
+        jour VARCHAR(10),
+        heureDebut TIME,
+        heureFin TIME,
+        statut VARCHAR(50),
+        etatEquipement TEXT,
+        idEPLTPS INT,
+        couleur_fond VARCHAR(20),
+        editable BOOLEAN
+    );
+    
+    -- Séances définitives
+    INSERT INTO temp_emploi_du_temps
+    SELECT 
+        s.idSeance,
+        NULL AS idTempSeance,
+        'définitive' AS type_seance,
+        s.idCR,
+        c.nomCR,
+        s.idES,
+        CONCAT(es.nomES, ' ', es.prenomES) AS nomES,
+        s.idSL,
+        sl.nomSL,
+        s.dateSeance,
+        CASE WEEKDAY(s.dateSeance)
+            WHEN 0 THEN 'Lundi'
+            WHEN 1 THEN 'Mardi'
+            WHEN 2 THEN 'Mercredi'
+            WHEN 3 THEN 'Jeudi'
+            WHEN 4 THEN 'Vendredi'
+            WHEN 5 THEN 'Samedi'
+            ELSE 'Dimanche'
+        END AS jour,
+        s.heureDebutSeance,
+        s.heureFinSeance,
+        s.statutSeance,
+        s.etatEquipement,
+        s.idEPLTPS,
+        CASE 
+            WHEN s.statutSeance = 'annulée' THEN '#FFCCCC'
+            WHEN s.statutSeance = 'remplacée' THEN '#FFFFCC'
+            ELSE '#CCFFCC'
+        END AS couleur_fond,
+        TRUE AS editable
+    FROM seance s
+    JOIN cours c ON s.idCR = c.idCR
+    JOIN enseignant es ON s.idES = es.idES
+    JOIN salle sl ON s.idSL = sl.idSL
+    WHERE s.idPM = p_idPM
+    AND s.dateSeance BETWEEN p_date_debut AND p_date_fin;
+    
+    -- Séances temporaires
+    INSERT INTO temp_emploi_du_temps
+    SELECT 
+        NULL AS idSeance,
+        st.idTempSeance,
+        'temporaire' AS type_seance,
+        st.idCR,
+        c.nomCR,
+        st.idES,
+        CONCAT(es.nomES, ' ', es.prenomES) AS nomES,
+        st.idSL,
+        sl.nomSL,
+        st.dateSeance,
+        CASE WEEKDAY(st.dateSeance)
+            WHEN 0 THEN 'Lundi'
+            WHEN 1 THEN 'Mardi'
+            WHEN 2 THEN 'Mercredi'
+            WHEN 3 THEN 'Jeudi'
+            WHEN 4 THEN 'Vendredi'
+            WHEN 5 THEN 'Samedi'
+            ELSE 'Dimanche'
+        END AS jour,
+        st.heureDebutSeance,
+        st.heureFinSeance,
+        st.statutSeance,
+        st.etatEquipement,
+        st.idEPLTPS,
+        '#E6E6FA' AS couleur_fond, -- Couleur lavande pour les séances temporaires
+        TRUE AS editable
+    FROM seance_temporaire st
+    JOIN cours c ON st.idCR = c.idCR
+    JOIN enseignant es ON st.idES = es.idES
+    JOIN salle sl ON st.idSL = sl.idSL
+    WHERE st.idPM = p_idPM
+    AND st.dateSeance BETWEEN p_date_debut AND p_date_fin;
+    
+    -- Résultat final
+    SELECT * FROM temp_emploi_du_temps
+    ORDER BY dateSeance, heureDebut;
+    
+    -- Nettoyage
+    DROP TEMPORARY TABLE IF EXISTS temp_emploi_du_temps;
+END$$
+
+DELIMITER ;
+
+
+
+
+le style de mon chants selection promotion dans mon formulaire de génération n'es pas parfait je veux se gens de style pareil pour mes chants de selection de mon formulaire d'ajout 
+<select class="form-select form-select-sm" aria-label=".form-select-sm example">
+  <option selected>Open this select menu</option>
+  <option value="1">One</option>
+  <option value="2">Two</option>
+  <option value="3">Three</option>
+</select>
+
+et mon bouton pour valider ma génération via mon formulaire de génération en recuperents les donnée afin d'execute la procédure ne passe pas aucune reation     
+
+le rafrechisement ne passe pas sa afficher pas les seances compris dans cette plage de date or je viends de crée et il on tous le meme id emploits de temps afin de permetre de remplie les donnee du haut semaine niveau année academique 
+
+et sy je fait une recherche sa affichera 
+donc maintenans il faut adapter pour le chants recherche si je veux afficher des seance temporaire ou publier   
+
+oui si il ya pas faudrais que le message soit un peut plus proffetionel et non une alerte banale stpl       
+
+la recherche ne passe toujours pas il a du male a execute la procédure qui permet d'afficher      
+
+le bouton recherche doi avoire une animation et j'ai lencer une rechercher  il ya des chants non remplie sa remplie pas mon tableau des seances crée au jours et heure qui le coresponds et le chants semaine du au rien n'afficher   
+                                                                                  
+
+a tu implemente bien les appelle des procédure qua j'apuis sur recherche et je ne voi
+
+s rien dans les cellule vérifier si ses pas du au footind ou si la corespondanse de l'endroits ou chaque information doi etre prérenplie est bien pris en compte   
+
+
+je veux que tu t'adpter a ma procédure sql, fait tout pour que sa passe que je vois les information de mes seance dans les cellule qui les coresponde inci que tout les detail de mon tableau emploits du tmps comporte toi comme un espert bakend
+
+
+surement l'afficharge blok a cause du language donc faudrais que meme si l'information donnée est en englais ou bien la disposition du forma de date est renverse
+
+je veux que meme si les info retourne soit en francais ou en anglais sa doit recupere 
+oui et noublie pas d'implementer pour tout type de forma de date
+
+
+le bouton de recherche nes pas annime et la recherche trouve l'info mes il ya un soucis d'afficharger rien n'afficher   
+
+rien naffiche dans les cellule se nes que le simbole plus d'ajout           
+
+
+OUI VAS Y  applique les modification restent et noublie pas que peut importe si les donnée recupere son en anglais il doive afficher vue que il on les corespondants en francais
+                                                                                                                                 
+oui heure et date et a tu supprimer les encien ficher api que j'utilisais pour fait ces opération ? cas on a plus besoin et noublie pas le fichier pour la modele d'ajout et modification                                                                                              
+
+fait en sorte que on utiliser que le version php pour fait la recherche l'actualisation des page la modification l'ajout et la génération la pubiblication , donc suprimer les api qui utilisais des methode ajax pour faire sa                         
+
+
+oui donne mois la liste et suprimer les automatiquement puis il faudrais que pour le formulaire d'ajout et de modification si il ya rien de disponible a cette période pour cette plage d'heure un message doit etre mis dans les chants pour me dire qu'il n'ya rien de disponible et la recherche de seance définitive ou temporaire en recuperent l'id la plage de date et le type qui est soit définitive ou temporaire regarde dans ma base de donnée et tu vera comment macher ma procédure rechercher_seances_promotion 
+
+
+la structure de ma page emploits du temps a changer il faut garde la meme structure et style précedents cas je ne voix rien mon tableaux statique mes boutons mon formulaire d'ajou tde modification mon chants recherche tout a disparue je nes que sa  
+
+voici a quoi resemble mma structure avents utilise se modele 
+
+je veux pas de l'ajax mes du php adapte sa a ma strucure déja en place et stpl ne modifier pas mon squelete et mon style de mon fichier comporte toit comme un espert bakend tu peut analyse ma base donnée tout mes procédure sont a l'intérieur les nom de mes tables 
+   
+
+
+
+----------------------------------------------------------
+oui adpter le html et mes bouton pour qu'il execute mes procédures      
+clic sur un chants vide formulaire d'ajout manuel déja présent dans mon code , cellule remplie clic proposition de reponse modification ou supresion voila comment je veux que sa soit 
+je veux que pour l'ajour comme pour la modification les information via le formulaire contenue dans le chant cours et le chants promotion soit charger depuis la table disponibilite es avec contrinte la date et plage heure définire sa recupere que les informations dons la disponibilite es qui a pour statut disponible et afficher dans les chants pareil pour le chants salle sa recupere que les salles disponible pour cette date et plage d'heure ou on a caucher et un careaus qui afficher l'équipement relie a cette salle choisir
+AVEC CETTE NOUVELLE BASE DE DONNée j'aimerais via mes procédure déclencher crée des seance que atrevers d'abord la table seance temporaire je pourais visualiser dans mon tableaux emploits de temps biens disposer au jours et heure corespondants  et modifier ou supprimer les détail de cette seance en cliquent dans la selule dans la quelle est ou ajouter une seance dans une celule vide et tous sa via un formulaire en remplisent tout les chants nécessaire qui donnerons biensur les enseignants et salle disponible . avents d'apuis sur le bouton publier qui vas me permetre de publier la promotion dons je viens de crée et qui est dans le tableaux emploit de temps en question les seance serons publier afin d'etre disponible dans la table seance et il faudras me permetre de visualise a la foits les seance de la table seance et fesans une recherche ou se dans temporaires nom publier bien remplie dans le tableaux emploits du temps avec toujours les possibilite d'ajout de modification et de
+suppretion .
+VOICI DONC MA PAGE EMPLOIS DE TEMPS COMMENSONS PAS LA GENERATION AUTOMATIQUE LORSQUE JE CLIC SUR LE BOUTON GENERE UN MINI FORMULAIRE DOIT S'afficher afin de me permetre de choisir la promotion et la période de date afin de génére lemplois de temps en cliquant sur valide  puis mon tableau afficher l'emplois de temps avec tout les détail nécéssaire dans la table niveau filiere promotion 
+les nom de mes procédures les voisi donc l'objectif globale est de recupere les info promotoin plage de date et déclancher la procédure avec ces parametre qui vas s'execute pour crée les seance temporaire dans sa table seance temporaire que je vais visualiser d'abords et modifier ou supprimer une seance si je veux , avents de publier et révisualise celle publier puisse que elle sera dans la table seance avec toujours comme possibilite de modifier ou supprimer des seances il faut que pour l'affichage les seances soit bien dans la plage de d(heure corespondants et le jours donc je veux garde ma structure de mon tableaux emplois de temps
+- generer_emplois_du_temps : genere les seances temporaires a partir des disponibilites.-
+ publier_seances : valide les seances temporaires pour les publier dans la table seance.
+
+
+
+
+*********************************************************************************************
+
+
+
+
+
+Génération automatique (bouton Générer)
+Au clic sur le bouton Générer :
+→ Afficher un mini-formulaire (modal) pour choisir la promotion et la période (date début/fin) la liste des promotion est filtre dans la table disponibilite enseignants en fonction de a plage de date pour ne permetre que de liste seulements les promotion dons les disponibilite on été fournie.
+→ Au clic sur « Valider », appel AJAX à la procédure generer_emplois_du_temps (via api_emploi.php) pour créer les séances temporaires.
+→ Après succès, rafraîchir le tableau pour afficher les séances temporaires.
+2. Affichage dynamique du tableau
+Le tableau emploi du temps doit afficher :
+Les séances temporaires (avant publication)
+Les séances publiées (après publication)
+Les séances doivent apparaître au bon jour et à la bonne heure.
+3. Ajout de séance (cellule vide)
+Clic sur une cellule vide :
+Ouvre le formulaire d’ajout (modal).
+Champs Cours, Enseignant, Salle :
+→ Remplis dynamiquement via AJAX, en interrogeant la table des disponibilités (statut = disponible) pour la date et la plage horaire sélectionnées.
+Champ Équipement :
+→ Affiche les équipements liés à la salle choisie.
+Validation :
+→ Appel AJAX à la procédure d’ajout (séance temporaire).
+4. Modification/Suppression de séance (cellule remplie)
+Clic sur une cellule remplie :
+Ouvre un modal avec les infos de la séance.
+Propose de modifier (formulaire pré-rempli) ou de supprimer la séance.
+Pour la modification :
+→ Les listes déroulantes (enseignant, salle, promotion.) sont filtrées dynamiquement selon la disponibilité pour la date/plage horaire fournie dans la table disponibilite es et disponibilite sal.
+Pour la suppression :
+→ Confirmation, puis suppression via AJAX.
+5. Publication
+Bouton Publier :
+Appel AJAX à la procédure publier_seances pour valider toutes les séances temporaires de la promotion.
+Rafraîchit le tableau pour afficher les séances publiées.
+6. Recherche/Filtrage
+Permet de visualiser soit les séances temporaires, soit les séances publiées, selon le filtre choisi.
+choix de la plage de date, choix du type affichage grace a un filtre dans mes deux table seance temporaire type temporaire, seance type publier la liste des promotion dons les seances ont été crée. nb: filtrage dans mes
+tables en fonction du type choisir.
+l'afficharger de mes seance dans mon tableau emploi du temps avec tout les détails que se soit apres generation, publication, ajout manuel ou recherche se fait via ma procédure suivente :
+DELIMITER $$
+
+DROP PROCEDURE IF EXISTS `rechercher_seances_promotion`$$
+CREATE PROCEDURE `rechercher_seances_promotion`(
+    IN p_idPM INT,
+    IN p_date_debut DATE,
+    IN p_date_fin DATE,
+    IN p_type_seance VARCHAR(20) -- 'temporaire', 'definitive', 'tous'
+)
+BEGIN
+    -- Si les dates ne sont pas fournies, on prend la semaine courante
+    IF p_date_debut IS NULL THEN
+        SET p_date_debut = CURDATE();
+    END IF;
+    
+    IF p_date_fin IS NULL THEN
+        SET p_date_fin = DATE_ADD(p_date_debut, INTERVAL 7 DAY);
+    END IF;
+    
+    -- Déterminer le filtre par type de séance
+    SET @filtre_temporaire = IF(p_type_seance IN ('temporaire', 'tous') OR p_type_seance IS NULL, 1, 0);
+    SET @filtre_definitive = IF(p_type_seance IN ('definitive', 'tous') OR p_type_seance IS NULL, 1, 0);
+    
+    -- Création d'une table temporaire pour les résultats
+    DROP TEMPORARY TABLE IF EXISTS temp_resultats_seances;
+    CREATE TEMPORARY TABLE temp_resultats_seances (
+        id_seance INT,
+        type_seance ENUM('temporaire', 'definitive'),
+        idCR INT,
+        nom_cours VARCHAR(100),
+        idES INT,
+        nom_enseignant VARCHAR(200),
+        idSL INT,
+        nom_salle VARCHAR(200),
+        date_seance DATE,
+        jour_semaine VARCHAR(10),
+        heure_debut TIME,
+        heure_fin TIME,
+        statut VARCHAR(50),
+        couleur_fond VARCHAR(20),
+        editable BOOLEAN,
+        idEPLTPS INT
+    );
+    
+    -- Séances définitives (si demandées)
+    IF @filtre_definitive = 1 THEN
+        INSERT INTO temp_resultats_seances
+        SELECT 
+            s.idSeance AS id_seance,
+            'definitive' AS type_seance,
+            s.idCR,
+            c.nomCR AS nom_cours,
+            s.idES,
+            CONCAT(es.nomES, ' ', es.prenomES) AS nom_enseignant,
+            s.idSL,
+            sl.nomSL AS nom_salle,
+            s.dateSeance AS date_seance,
+            CASE WEEKDAY(s.dateSeance)
+                WHEN 0 THEN 'Lundi'
+                WHEN 1 THEN 'Mardi'
+                WHEN 2 THEN 'Mercredi'
+                WHEN 3 THEN 'Jeudi'
+                WHEN 4 THEN 'Vendredi'
+                WHEN 5 THEN 'Samedi'
+                ELSE 'Dimanche'
+            END AS jour_semaine,
+            s.heureDebutSeance AS heure_debut,
+            s.heureFinSeance AS heure_fin,
+            s.statutSeance AS statut,
+            CASE 
+                WHEN s.statutSeance = 'annulée' THEN '#FFCCCC'
+                WHEN s.statutSeance = 'remplacée' THEN '#FFFFCC'
+                ELSE '#CCFFCC'
+            END AS couleur_fond,
+            TRUE AS editable,
+            s.idEPLTPS
+        FROM seance s
+        JOIN cours c ON s.idCR = c.idCR
+        JOIN enseignant es ON s.idES = es.idES
+        JOIN salle sl ON s.idSL = sl.idSL
+        WHERE s.idPM = p_idPM
+        AND s.dateSeance BETWEEN p_date_debut AND p_date_fin;
+    END IF;
+    
+    -- Séances temporaires (si demandées)
+    IF @filtre_temporaire = 1 THEN
+        INSERT INTO temp_resultats_seances
+        SELECT 
+            st.idTempSeance AS id_seance,
+            'temporaire' AS type_seance,
+            st.idCR,
+            c.nomCR AS nom_cours,
+            st.idES,
+            CONCAT(es.nomES, ' ', es.prenomES) AS nom_enseignant,
+            st.idSL,
+            sl.nomSL AS nom_salle,
+            st.dateSeance AS date_seance,
+            CASE WEEKDAY(st.dateSeance)
+                WHEN 0 THEN 'Lundi'
+                WHEN 1 THEN 'Mardi'
+                WHEN 2 THEN 'Mercredi'
+                WHEN 3 THEN 'Jeudi'
+                WHEN 4 THEN 'Vendredi'
+                WHEN 5 THEN 'Samedi'
+                ELSE 'Dimanche'
+            END AS jour_semaine,
+            st.heureDebutSeance AS heure_debut,
+            st.heureFinSeance AS heure_fin,
+            st.statutSeance AS statut,
+            '#E6E6FA' AS couleur_fond, -- Couleur lavande pour les séances temporaires
+            TRUE AS editable,
+            st.idEPLTPS
+        FROM seance_temporaire st
+        JOIN cours c ON st.idCR = c.idCR
+        JOIN enseignant es ON st.idES = es.idES
+        JOIN salle sl ON st.idSL = sl.idSL
+        WHERE st.idPM = p_idPM
+        AND st.dateSeance BETWEEN p_date_debut AND p_date_fin;
+    END IF;
+    
+    -- Résultat final trié par date et heure
+    SELECT * FROM temp_resultats_seances
+    ORDER BY date_seance, heure_debut;
+    
+    -- Nettoyage
+    DROP TEMPORARY TABLE IF EXISTS temp_resultats_seances;
+END$$
+
+DELIMITER ;
+
+--------------------------------------------------------------------------------------------------------------
+
+je veux que tu applique tout ces corection comporte toi comme un expert en bakend pour que chaque partie demande puisse etre opérationnel
+
+a tu pris connaissance des ortographe  non des tables   , id ...   via ma base de donnée que j'ai esporter qui sappele bd_application_web_emplois_du_temps.sql si non vérifier alors les nom des tables , id ..  et corriger                                                    
+
+les table comme disponibilite sal , disponibilite es , seance, seance_temporaire recupere leur detail et voire si tu a bien pris les meme nom pour pouvoir établie des connection 
+
+oui je veux tout les fichier en relation avec mon fichier emploi du temps.php
+
+
+mon formulaire qui doit aparetre quents je clique sur genere emploits du temps n"apparet pas et mes liste promotion salle enseignents en gros tout mes liste déroulente n'afficher toujours rien dans leur contenue 
+ 
+
+
+
+
+
+pour la generation la liste promotion doit afficher les promotion disponible a cette plage de date dans disponibilite enseignants et pour le chants ajours on doit choisir l'enseignants qui a fournie sa disponibilite pour cette plage de date de la promotion choisir puis en suite le chants cours en dessous qui 
+afficher le ou les cours que l'enseignents a prévue donnée pour cette promo
+
+
+faudrais que aussi qunats au moins une seance est dans le tableaux pour l'afficharge on est aussi les détail de année academique qui permet de savoir dans quelle année scholaire on est et sela pas exemple les année schoolaire pas exemple 22 novembre 2024 est concidere comme année de 2024 a 2025 qui s'arrete en septembre pour encore une nouvelle année scholaire.
+détail du niveau  niveau  et semaine du ... au .... tu peut avoir tout ces donnée via l'id emploits du temps qui est lié a la seance 
+
+
+fait tout les correction nessesaire automatiquement 
+
+
+l'affichager des seance après génération ne seffectue pas et la recgherghe via le remplissage des chants du heut ne passe et le chants promotion du chants recherche afficher une erreure de chargement 
+
+le chants promotion doi juste afficher les promotion de cette période de date dons une seance ou seance temporaire  lui a été atribuer a tu faire de sorte a se que l'api de generation appel le bon nom de la fonction qui est sence rafrechie le tableaux et si il ya d'autre version non utilise de scripte de rafficher tableau statique supprimer les
+
+
+
+je clic sur recherche je n'ai aucune reation le bouton ne me retourne pas de message et toujours rien dans les chants je croire qu'il faut prendre en compte tout type de formare de date d'heure et la langue aussi du jours  et au clic aussi mon formulaire d'ajout manuel n'aparet pas 
+
+
+normalement ma table seance ne contient pas de chants jours de la semaine donc le jours doit etre déterminer automatiquement en fonction de la date 
+
+
+et au clic dans un chants remplie aucune proposition de reponse telle que supprimer ou modifier n'afficher afin de soit modifier ou supprimer 
+
+donc faudrais que modifier est un formulaire comme celui de ajouter avec un style diferents et supprimer un formalaire de confirmation de suppretion en montreint les détail
+
+
+
+le message est lent a afficher et il ya toujours une erreur de plage de date et rend le bouton génére anime et j'ai un soucis d'afficharge  la table n'afficher pa les seance génére 
+
+
+j'ai une erreur lors de la génération qui dit de choisir le bon forma de date anne/mois/jours 
+
+
+
+après génération le type pas défaut choisir est temporaire et celui publier est définitive et faudrais que aussi qunats au moins une seance est dans le tableaux pour l'afficharge on est aussi les détail de année academique qui permet de savoir dans quelle année scholaire on est et sela pas exemple les année schoolaire pas exemple 22 novembre 2024 est concidere comme année de 2024 a 2025 qui s'arrete en septembre pour encore une nouvelle année scholaire.
+détail du niveau  niveau  et semaine du ... au .... tu peut avoir tout ces donnée via l'id emploits du temps qui est lié a la seance 
+
+
+le niveau sa peut etre pas exemple L1 informatique groupe A 
+
+ET DANS LES CELLULE IL faudrais ajouter l'équipements aussi d'emploits du temps 
+
+faudrais que le modèle d'ajout soit uniquement pour luis 
+
+
+le chants de proposition de choir entre modifier et supprimer rend le plus moderne et proffetionnel 
+
+
+je veux que après tout type d'opération mon tableau s'actualise et pour le modele d'ajout après clic dans une  cellule ou pas défaut il n'ya aucun emploits du temps encore présent lorsque je clic dans la cellule et que ces la premiere seance dans la cellule la plage d'heure est remplie automatiquement et la date et heure ou doit se déroule la seule seance est choisir et si je valider les donnée son actualiser annee academie niveau semaine du au si je doit crée une deuxieme au clic dans un autres chants la date est automatiquement déduire puis en fonction de cette 
+date les promotion disponible ayent été déclare dans la disponibilite enseignents est liste dans son chants puis le chants liste enseignants est remplies des enseignents relie a cette promotion pour cette datte et heure puis le chants cours que l'enseignents doit dispenser est remplie automatiquement puis on choisir une salle parmie tout les salle disponible a cette date et plage heure mes dans la table disponibilite salle en fonction du choirs le chants équipements afficher les équipemnts ratacher a lui
+avec un bouton enregistre qui permet d'envoyer ces donnée a ma procédure qui vas executer puis un autre bouton  annuler
+
+
+la selection d'une promotion ne filtre pas bien les promotions dons une disponibilite dans la table disponibilite es lui a été déclare et mets le chants cours juste après le choirs de l'enseignents puis en fin le chants équipement n'afficher pas bien 
+les équipements en relation avec la salle avec possibilite de choisir plusieur 
+
+
+MON FICHIER DE CONNECTION A MA BASE DE DONNEE EST CONNECTIONBD.php donc stpl n'utilise pas un autre nom 
+
+oui je veux 
+
+laisse la selection multiple d'un equipement 
+
+
+pour le vole liste promotion qui est dans ma partie de génération n'afficher pas les promotion et l'orsque le formulaire modifier aparet il ne charge pas bien tout les donnée dans les chants listes pareil pour le formulaires modifier il n'afficher pas les info a supprimer 
+
+
+
+le chants de la  liste promotion n'afficher toujours pas les infos
+
+
+
+vérifier bien les valeurs id nom recupere si elle coresponde a se de ma base de donnée 
+
+j'ai bien des donnée d'une promotion qui ont des cours associer avec enseignents 
+
+sa passe toujours pas , donc contenton nous d'afficher que les promotion qui sont disponible sur cette plage de date dans la table disponibilite es 
+
+les seance pour cette période on tous été déja génére ou publier
+
+
+vérifier alors si il ya d'autre fichier ou endroit ou on utilise toujours conn au lieux de pdo
+
+
+
+un bouton pour vide les chants du tableaux et il faut que les formulaires modification et suppretion charge bien les données de la ou on clic 
+
+le bouton vide les chants du tableau sen actualise ma page emploi du temps na pas été ajouter 
+
+
+mes je veux un bouton vide pour ma page emplois du temps au lieu de d'actualise a chaque foit 
+
+il doit aussi vide les chants recherches niveau année et semaine du 
+
+mon formulaires ajours n'afficher toujours pas dans c'est chants selection les données voulues
+
+ 
+3. Ajout de séance (cellule vide)
+Clic sur une cellule vide :
+Ouvre le formulaire d’ajout (modal).
+Champs Cours, Enseignant, Salle :
+→ Remplis dynamiquement via AJAX, en interrogeant la table des disponibilités (statut = disponible) pour la date et la plage horaire sélectionnées.
+Champ Équipement :
+→ Affiche les équipements liés à la salle choisie.
+Validation :
+→ Appel AJAX à la procédure d’ajout (séance temporaire).
+
+
+
+a tu vérifier aussi le html des chants pour qui afficher les donnée 
+
+
+
+
+
+ses l'affirchager qui cause problème rien ne safficher dans mes chants pour que je choisisse 
+
+------------------------------------------------------------------------------------------------
+
+Les chants ajours de mon formulaire ajour seance ne passe pas les chants son toujours vide aucune donnée 
+
+Champs Cours, Enseignant, Salle :
+→ Remplis dynamiquement via AJAX, en interrogeant la table des disponibilités (statut = disponible) pour la date et la plage horaire sélectionnées.
+Champ Équipement :
+→ Affiche les équipements liés à la salle choisie.
+Validation :
+→ Appel AJAX à la procédure d’ajout (séance temporaire). je veux que l'orsque je choisir la date la promotion disponible a cette date et plage d'heure s'affiicher dans sont chants pareil pour le chants enseignants cours et salle disponile puis aux choire de la salle les équipement qui luis sont atribuer 
+s'afficher 
+
+
+
+pour l'ajout voici comment sa doit fonctioner:
+1.quants je vais clique dans une sellule vide et que il ya d'autre seance dans l'emploits du temps il faut remplie dynamiquement toujours la plage d'heure mes la date et la promotion concerne en fonction de sa le chants enseignants me donnera les enseignants disponible a cette date et plage d'heure et le cours que l'enseignant a fournie dans sa disponibilite qui est la table disponibilite es 
+puis en fonction de la date et plage d'heure le chants salle me donne la ou les salle disponible pour cette date et plage d'heure puis se je choisir la salle l'équipements qui lui est relie luis est atribuer si il n'ya rien de disponible dan disponible slt alors un message doit etre écrire dans les chants pour dire que il n'ya rien de disponible mes si tout les chants on pus etre remplie on clic sur valide et sa envoyer les donnée a ma procédure et sa lance et ajouter la seance au tableau 
+2.si il n'ya pas encore d'autre seance se qui veut dire que a l'ouverture de l'ajout seule la plage d'heure se charge puis on choisir nous meme la date puis en fonction de la date et de l'heure sa donne les promotion qui son dans la table disponibilite es dons lenseignants est disponible puis au chois da la promotion le chants enseignants afficher le ou les enseignants qui on prevu etre la pour cette promo a cette date et plage d'heure anci que les cours tout ces recherche son fon via la table disponibilite es et si un chants na pas de donnée trouver mertre aucune donnée trouver
+puis le chants salle luis afficher les salle disponible a cette date et plage d'heure puis au choir de la salle le chants de l'equipement se remplie si il n'ya pas de donnée trouver le dire dans les chants mes si tout les chants on été remplie on clique sur valider sa envoyer a ma procédure d'ajout 
+
+DROP PROCEDURE IF EXISTS `ajouter_seance`$$
+CREATE DEFINER=`root`@`localhost` PROCEDURE `ajouter_seance` (
+    IN `p_type` VARCHAR(20), 
+    IN `p_idPM` INT, 
+    IN `p_idCR` INT, 
+    IN `p_idES` INT, 
+    IN `p_idSL` INT, 
+    IN `p_date` DATE, 
+    IN `p_heure_debut` TIME, 
+    IN `p_heure_fin` TIME, 
+    OUT `p_nouvel_id` INT, 
+    OUT `p_resultat` VARCHAR(255)
+BEGIN
+    DECLARE v_idEPLTPS INT;
+    DECLARE v_intersection INT;
+    DECLARE v_disponibilite_enseignant INT;
+    
+    -- Vérifier les conflits de salle
+    SELECT COUNT(*) INTO v_intersection
+    FROM (
+        SELECT idSL, dateSeance, heureDebutSeance, heureFinSeance 
+        FROM seance 
+        WHERE idSL = p_idSL AND dateSeance = p_date
+        UNION ALL
+        SELECT idSL, dateSeance, heureDebutSeance, heureFinSeance 
+        FROM seance_temporaire 
+        WHERE idSL = p_idSL AND dateSeance = p_date
+    ) AS seances
+    WHERE p_heure_debut < heureFinSeance AND p_heure_fin > heureDebutSeance;
+    
+    -- Vérifier disponibilité enseignant
+    SELECT COUNT(*) INTO v_disponibilite_enseignant
+    FROM disponibilite_es
+    WHERE idES = p_idES 
+    AND dateDSPES = p_date
+    AND heureDebutDSPES <= p_heure_debut
+    AND heureFinDSPES >= p_heure_fin
+    AND statutDSPES = 'disponible';
+    
+    IF v_intersection > 0 THEN
+        SET p_resultat = 'Erreur : La salle est déjà occupée à ce créneau';
+        SET p_nouvel_id = NULL;
+    ELSEIF v_disponibilite_enseignant = 0 THEN
+        SET p_resultat = 'Erreur : L\'enseignant n\'est pas disponible à ce créneau';
+        SET p_nouvel_id = NULL;
+    ELSE
+        -- Trouver ou créer un emploi du temps
+        SELECT idEPLTPS INTO v_idEPLTPS FROM promotion WHERE idPM = p_idPM;
+        
+        IF v_idEPLTPS IS NULL THEN
+            INSERT INTO emploi_du_temps (dateDebutEPLTPS, dateFinEPLTPS)
+            VALUES (p_date, DATE_ADD(p_date, INTERVAL 7 DAY));
+            
+            SET v_idEPLTPS = LAST_INSERT_ID();
+            UPDATE promotion SET idEPLTPS = v_idEPLTPS WHERE idPM = p_idPM;
+        END IF;
+        
+        -- Insertion selon le type
+        IF p_type = 'definitive' THEN
+            INSERT INTO seance (
+                dateSeance, heureDebutSeance, heureFinSeance,
+                idCR, idEPLTPS, idES, idPM, idSL, statutSeance
+            ) VALUES (
+                p_date, p_heure_debut, p_heure_fin,
+                p_idCR, v_idEPLTPS, p_idES, p_idPM, p_idSL, 'prévu'
+            );
+            SET p_nouvel_id = LAST_INSERT_ID();
+            
+            -- Historique
+            INSERT INTO historique_seance (idSeance, action, auteur, commentaire)
+            VALUES (p_nouvel_id, 'creation', 'application', 'Nouvelle séance définitive');
+        ELSE
+            INSERT INTO seance_temporaire (
+                dateSeance, heureDebutSeance, heureFinSeance,
+                idCR, idEPLTPS, idES, idPM, idSL, statutSeance
+            ) VALUES (
+                p_date, p_heure_debut, p_heure_fin,
+                p_idCR, v_idEPLTPS, p_idES, p_idPM, p_idSL, 'prévu'
+            );
+            SET p_nouvel_id = LAST_INSERT_ID();
+            
+            -- Historique
+            INSERT INTO historique_seance (idSeance, action, auteur, commentaire)
+            VALUES (p_nouvel_id, 'creation', 'application', 'Nouvelle séance temporaire');
+        END IF;
+        
+        -- Mettre à jour la disponibilité de l'enseignant
+        UPDATE disponibilite_es
+        SET statutDSPES = 'indisponible',
+            idPM = p_idPM,
+            idCR = p_idCR
+        WHERE idES = p_idES
+        AND dateDSPES = p_date
+        AND heureDebutDSPES <= p_heure_debut
+        AND heureFinDSPES >= p_heure_fin;
+        
+        -- Synchroniser les disponibilités
+        CALL SynchroniserDisponibilitesEnseignants();
+        CALL GererDisponibilitesSalles();
+        
+        SET p_resultat = 'Séance ajoutée avec succès';
+    END IF;
+END$$
+
+
+
+
+
+
+********************************************************************************
+
+Cas 1 : Il y a déjà des séances dans l’emploi du temps
+Quand on clique sur une cellule vide :
+Plage horaire : pré-remplie (OK)
+Date : pré-remplie (celle de la cellule)
+Promotion : pré-remplie (celle de l’emploi du temps affiché)
+Enseignant : liste des enseignants disponibles à cette date/plage pour cette promotion (via disponibilite_es)
+Cours : liste des cours que l’enseignant a dans sa disponibilité à cette date/plage
+Salle : liste des salles disponibles à cette date/plage (via disponibilite_slt)
+Équipement : liste des équipements de la salle choisie
+Si aucune donnée pour un champ, afficher « Aucune donnée trouvée »
+Si tout est rempli : bouton Valider envoie à la procédure d’ajout
+Cas 2 : Il n’y a pas encore de séance
+À l’ouverture du modal :
+Plage horaire : pré-remplie
+Date : à choisir par l’utilisateur
+Promotion : liste des promotions pour lesquelles il y a des enseignants disponibles à cette date/plage (via disponibilite_es)
+Enseignant : liste des enseignants disponibles pour la promotion/date/plage
+Cours : liste des cours de l’enseignant pour cette promo/date/plage
+Salle : liste des salles disponibles à cette date/plage
+Équipement : liste des équipements de la salle choisie
+Si aucune donnée pour un champ, afficher « Aucune donnée trouvée »
+Si tout est rempli : bouton Valider envoie à la procédure d’ajout
+
+-----------------------------------------------------------------------------------------------
+
+
+
+
+L'AJOUT MANUEL PASSE MAINTENANT FAUDRAIS QUE Apres l'ajout sa afficher les donnée exactement avec les detail nessesaire comme de la maniere sa afficher quants on fait la recherche 
+
+JE VEUX QUE APRès ajours faudrais sapuis sur la recherche sa procédure qui permet d'afficher les seance d'une promotion et les remplie dans les sellule il suffir que a chaque ajour sa 
+lance la recherche pour selui remplie et sa afficher 
+
+
+quant j'ajoute une seance via mon formulaire ajout sa afficher pas les donnee dans mon tableau emploi du temps pours que je voie se que je vien de faire 
+
+
+toujours pas de rafrechissement pour pouvoir vois la seance ajoute 
+
+
+
+
+je peut pas etre rediriger ves emplois du temps vue que après l'ajout je suis toujours dans ma page emploi du temps 
+
+
+
+sa passe pas et il ya un message qui est sortie disans promotion manquante il a donc du male a recupere l'id de la promotion
+
+pour le refrichement il narrive pas a recupere l'id de la promotion et pour les plage de date il mes la meme date je voudrais que avec cette date on determine la date debut de la semaine lundi a dimancher pour mieux rafrechier 
+
+tout passe sauf l'envoyer de l'id promotion dans le chants select de promotion pour que le rafrechissement passe 
+
+ MAINTENANS FAUDRAIS AUSSI QUE PAREIL APRES GENERATION SA AFFICHER AUSSI LES SEANCE CREE
+
+
+il sagit la du voler afficharge après generation il a du male en rafrichie pour afficher les seance pas ce que l'id promotion n'es pas reccupere comme le probleme que on avait avent pour l'ajout donc essaye de prendre exemple sur l'ajout et mets ajout les donnée 
+
+
+
+5. Publication
+Bouton Publier :
+Appel AJAX à la procédure publier_seances pour valider toutes les séances temporaires de la promotion.
+maintenans gerons l'aficharge après publication comme quant on genere  
+DELIMITER $$
+
+DROP PROCEDURE IF EXISTS publier_seances$$
+
+CREATE DEFINER=`root`@`localhost` PROCEDURE `publier_seances` (
+    IN `p_idPM` INT
+)
+BEGIN
+    DECLARE done INT DEFAULT FALSE;
+    DECLARE v_idTempSeance INT;
+    DECLARE v_dateSeance DATE;
+    DECLARE v_heureDebut TIME;
+    DECLARE v_heureFin TIME;
+    DECLARE v_idES INT;
+    DECLARE v_idCR INT;
+    DECLARE v_idSL INT;
+    DECLARE v_etatEquipement VARCHAR(50);
+    DECLARE v_idSeance INT;
+    DECLARE v_idEPLTPS INT;
+    DECLARE v_nbPubliees INT DEFAULT 0;
+
+    DECLARE cur CURSOR FOR 
+        SELECT idTempSeance, dateSeance, heureDebutSeance, heureFinSeance,
+               idES, idCR, idSL, etatEquipement
+        FROM seance_temporaire
+        WHERE idPM = p_idPM AND statutSeance = 'prévu';
+
+    DECLARE CONTINUE HANDLER FOR NOT FOUND SET done = TRUE;
+
+    -- Vérifier ou créer emploi du temps
+    SELECT idEPLTPS INTO v_idEPLTPS FROM promotion WHERE idPM = p_idPM;
+
+    IF v_idEPLTPS IS NULL OR v_idEPLTPS = 0 THEN
+        INSERT INTO emploi_du_temps (dateDebutEPLTPS)
+        VALUES (CURDATE());
+
+        SET v_idEPLTPS = LAST_INSERT_ID();
+        UPDATE promotion SET idEPLTPS = v_idEPLTPS WHERE idPM = p_idPM;
+    END IF;
+
+    START TRANSACTION;
+
+    OPEN cur;
+
+    read_loop: LOOP
+        FETCH cur INTO v_idTempSeance, v_dateSeance, v_heureDebut, v_heureFin,
+                      v_idES, v_idCR, v_idSL, v_etatEquipement;
+        IF done THEN
+            LEAVE read_loop;
+        END IF;
+
+        INSERT INTO seance (
+            dateSeance, heureDebutSeance, heureFinSeance,
+            idCR, idEPLTPS, idES, idPM, idSL,
+            etatEquipement, statutSeance
+        ) VALUES (
+            v_dateSeance, v_heureDebut, v_heureFin,
+            v_idCR, v_idEPLTPS, v_idES, p_idPM, v_idSL,
+            COALESCE(v_etatEquipement, 'inconnu'), 'prévu'
+        );
+
+        SET v_idSeance = LAST_INSERT_ID();
+        SET v_nbPubliees = v_nbPubliees + 1;
+
+        DELETE FROM seance_temporaire WHERE idTempSeance = v_idTempSeance;
+
+        INSERT INTO historique_seance (idSeance, action, auteur, commentaire)
+        VALUES (v_idSeance, 'publication', 'système', 
+                CONCAT('Séance publiée pour la promotion ', p_idPM));
+    END LOOP;
+
+    CLOSE cur;
+
+    COMMIT;
+
+    IF v_nbPubliees = 0 THEN
+        SELECT 'Aucune séance publiée - Vérifiez les séances temporaires' AS resultat;
+    ELSE
+        SELECT CONCAT(v_nbPubliees, ' séance(s) publiée(s) avec succès') AS resultat;
+    END IF;
+END$$
+
+DELIMITER ;
+
+
+
+
+
+
+
+maintenants je veux que on adapter mon formulaire mmodifier pour pouvoir faire la modification d'une seance 
+
+DELIMITER $$
+CREATE PROCEDURE modifier_seance(
+    IN p_id INT,
+    IN p_type VARCHAR(20), -- 'temporaire' ou 'definitive'
+    IN p_idCR INT,
+    IN p_idES INT,
+    IN p_idSL INT,
+    IN p_date DATE,
+    IN p_heure_debut TIME,
+    IN p_heure_fin TIME,
+    IN p_statut VARCHAR(50),
+    OUT p_resultat VARCHAR(255)
+)
+BEGIN
+    DECLARE v_idPM INT;
+    DECLARE v_idEPLTPS INT;
+    DECLARE v_intersection INT;
+
+    -- Vérifie conflits salle
+    SELECT COUNT(*) INTO v_intersection
+    FROM (
+        SELECT idSL, dateSeance, heureDebutSeance, heureFinSeance 
+        FROM seance 
+        WHERE idSL = p_idSL AND dateSeance = p_date AND idSeance != IF(p_type = 'definitive', p_id, -1)
+        UNION ALL
+        SELECT idSL, dateSeance, heureDebutSeance, heureFinSeance 
+        FROM seance_temporaire 
+        WHERE idSL = p_idSL AND dateSeance = p_date AND idTempSeance != IF(p_type = 'temporaire', p_id, -1)
+    ) AS seances
+    WHERE p_heure_debut < heureFinSeance AND p_heure_fin > heureDebutSeance;
+
+    IF v_intersection > 0 THEN
+        SET p_resultat = 'Erreur : La salle est déjà occupée à ce créneau';
+    ELSE
+        IF p_type = 'definitive' THEN
+            SELECT idPM, idEPLTPS INTO v_idPM, v_idEPLTPS FROM seance WHERE idSeance = p_id;
+
+            UPDATE seance SET
+                idCR = p_idCR,
+                idES = p_idES,
+                idSL = p_idSL,
+                dateSeance = p_date,
+                heureDebutSeance = p_heure_debut,
+                heureFinSeance = p_heure_fin,
+                statutSeance = p_statut
+            WHERE idSeance = p_id;
+
+        ELSE
+            SELECT idPM, idEPLTPS INTO v_idPM, v_idEPLTPS FROM seance_temporaire WHERE idTempSeance = p_id;
+
+            UPDATE seance_temporaire SET
+                idCR = p_idCR,
+                idES = p_idES,
+                idSL = p_idSL,
+                dateSeance = p_date,
+                heureDebutSeance = p_heure_debut,
+                heureFinSeance = p_heure_fin,
+                statutSeance = p_statut
+            WHERE idTempSeance = p_id;
+        END IF;
+
+        -- Appel procédures de synchronisation si besoin
+        CALL SynchroniserDisponibilitesEnseignants();
+        CALL GererDisponibilitesSalles();
+
+        SET p_resultat = 'Séance modifiée avec succès';
+    END IF;
+END$$
+DELIMITER ;
+
+cas le formulaire modifier ne charger pas les données dans ces chants pour pouvoir faire des modification 
+
+
+
+
+IL FAUDRAIS QUE AUX CLIC COMME D'habitude dans la cellule la proposition de reponce modifier ou supprimer puisse corectement recupere les donnée de la seance ou on a clique
+
+la poposition de reponse ne reccupere tout les donnée de lendroid tape elle prends que le cour et l'heure il manque la date et les autres chants enseignant promotion salle et equipement voici ou se trouve mon modale choire 
+
+
+sa recupere mes sa afficher pas le js les nom les id sont il corecte si un soucis il faut charge les donnée depuis la table seance temporaire ou definitive 
+
+maintenants faudrais que l'orsque j'apuis sur modifier sa remplie les chants de ces donnée vue que les donnée depuis la table seance temporaire ou definitive  doit etre charger dans les chants du formulaire modifier donc vérifier les script les js et nom id etc 
+
+CES LE MESSAGE QUI EST DANS LA CONSOLE REPONCE 
+ 
+IL YA DES INFO DANS LE CHANTS SERTE MES A CAUSE DU STYLE INTERIEUR DES CHANTS BLANC ON VOIR PAS ET LES INFO OU JAI CLIQUE QUI DOIVE AFFICHER N'affiche pas d'abord avent que je modifier 
+
+en proffite pour rendre ma page responsive bouton chants de selection de saisie et applique un style proffetionnel beau sens trop de melenge de couleur comporte toi comme un expert fotink a mon tableau emploi du temps 
+
+
+il faut que comme avents le chants niveau aparets es licence 1 informatique groupe A et peut tu changer le style de mon formulaire d'ajout et le formulaire de modification ne charge pas encore tout les données dans mon chants pourque je voye avents de modifier le chants en quesion
+je rappele qu'il nous surffi d'envoyer les donnée a la procédure de modification pour que elle execute 
+
+
+
+JE NE VEUX PLUS TROP DE COULEUR BLEU DANS MON PROJET CAS LES COULEUR PRINCIPALE SON ORANGE BLANC ROSE ET VIOLE ET MES BOUTON DOIT ETRE ANNIME ET JE VEUX SE STYLE DE LISTE DeROULANTE  <select class="form-select form-select-sm" aria-label=".form-select-sm example">
+<select> 
+ <option selected>Open this select menu</option>
+  <option value="1">One</option>
+  <option value="2">Two</option>
+  <option value="3">Three</option>
+</select>
+
+
+faut revoir le style je veux pas de melange de couleur quelle que chose de naurel visible pas trop epuisent pour les yeux et pas de couleur bleu utilison du orange mes avec peut de opacite , blan
+
+  
+  <option selected>Open this select menu</option>
+  <option value="1">One</option>
+  <option value="2">Two</option>
+  <option value="3">Three</option>
+</select> utilise se style pour mes selecte le chants niveau n'afficher toujours rien prends exemple sur celui de année academique et essayer de corriger cette erreure
+
+
+
+
+***********************************************************************************************
+
+DELIMITER $$
+
+CREATE PROCEDURE visualiser_seances_definitives()
+BEGIN
+    SELECT 
+        s.idSeance,
+        s.dateSeance,
+        s.heureDebutSeance,
+        s.heureFinSeance,
+        s.statutSeance,
+        s.raison_annulation,
+        s.etatEquipement,
+        
+        cr.nomCR AS cours,
+        es.nomES AS enseignant_nom,
+        es.prenomES AS enseignant_prenom,
+        pm.fillierePM AS filiere,
+        pm.niveauPM AS niveau,
+        sl.nomSL AS salle,
+        sl.batimentSL AS batiment
+
+    FROM seance s
+    INNER JOIN cours cr ON s.idCR = cr.idCR
+    INNER JOIN enseignant es ON s.idES = es.idES
+    INNER JOIN promotion pm ON s.idPM = pm.idPM
+    INNER JOIN salle sl ON s.idSL = sl.idSL
+    ORDER BY s.dateSeance, s.heureDebutSeance;
+END$$
+
+DELIMITER ;
+
+
+
+*********************************************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+******************************************************************************************
+maintenants feson pareil pour la page emplois du temps enseignants avec cette procédure 
+
+
+DELIMITER $$
+
+CREATE PROCEDURE visualiser_emplois_enseignants_par_periode(
+    IN p_date_debut DATE,
+    IN p_date_fin DATE
+)
+BEGIN
+    SELECT 
+        s.idSeance,
+        s.dateSeance,
+        s.heureDebutSeance,
+        s.heureFinSeance,
+        es.idES,
+        es.nomES AS enseignant_nom,
+        es.prenomES AS enseignant_prenom,
+        cr.nomCR AS cours,
+        pm.fillierePM AS filiere,
+        pm.niveauPM AS niveau,
+        sl.nomSL AS salle,
+        sl.batimentSL AS batiment,
+        s.statutSeance
+
+    FROM seance s
+    INNER JOIN enseignant es ON s.idES = es.idES
+    INNER JOIN cours cr ON s.idCR = cr.idCR
+    INNER JOIN promotion pm ON s.idPM = pm.idPM
+    INNER JOIN salle sl ON s.idSL = sl.idSL
+
+    WHERE s.dateSeance BETWEEN p_date_debut AND p_date_fin
+    ORDER BY es.idES, s.dateSeance, s.heureDebutSeance;
+END$$
+
+DELIMITER ;
+
+
+
+j'ai une erreur ajax pour mes formulaire modification vue et supprimer de chaque liste cas il utilise toujours une connection conn au lieux de pdo donc inspecte tout les fichier et corriger se la partout ou tu vois conn changer en pdo 
+
+
+IL faut des iconnes et ajoute un peut de style profetionnel 
+
+
+
+
+MAINTENANTS POUR MA LISTE SALLE je veux que la liste qui afficher les disponibilite est des bouton supprimer aussi et une possibilite de changer le statut en disponible réservé ou maintenances 
+
+
+oui et mon bouton pour changer le statut dans les formulaire qui aparet quant je clic sur tout les disponibilite et sur l'iconne du formulaire disponibilite n'y sont pas  pour que je puisse changer le statu voici la ligne des modale fait en sorte que sapuisse afficher les donnee de ma base de donne 
+
+
+je veux garde se style juste pouvoire changer le statut de la disponibilite sllt en réserve maintenance disponible 
+
+
+
+le fichier existe mes j'arrive pas a changer le statut 
+
+
+les corection nécessaire pour que sa passe   
+
+
+sur ces deux fichier qui recupere l'emploits du temps de etudiants et enseignants pour afficher dans le tableau de bord tout les emplois du temps crée et disponible pour les deux semaine la semaine actuel et celle a venie si disponible  et avec mes chants qui sont haut qui donne le total exacte des elements 
+
+je veux pas se modale je veux que pluto les emploits du temps afficher tous ici sens recherche avec un chants pour montre le nombre d'emploi du temps publier 
+
+enleve le bouton modifier et ajouter pluto dautre chants pour avoire access a tout mes autres page rapidemant et rends les chants annimé les iconnes 
+
+
+
+
+je veux que les ecriture des chants de redirection de mon tableau de bord soi visible et il faut que les icone soi en mouvement même si il ya pas la souri la dessu et pour le chants vois le nombre d'emplois du temps publie tu doit tire les infos de la table emploi du temps
+et ameliore le style et si possible un graphe qui montre les statistiques des disponibiilite enseignants fournie pas mois 
+
+MAINTENANTS JE VEUX fait l'interface profil qui doit aparetre en flotants  quants je clic sur l'icone de photo et puis profil de mon menu  il doit aparetre en flotants et il doit tire ces info de la table utilisateur 
+
+
+ma page menu ses la que les modifiecation doit etre applique et non dans le tableaux de bord 
+
+
+applique tout les modification nessesaire pour que lorsque je clic sur l'iconne profil le profil affiche 
+
+
+je veux que sa coresponds comme sur la photo la partie ou on doit metre pas exemple la photo de l'utilisateur doit etre comme sur la photo 
+
+les bouton son trop lage et gros donc il faut les reduire et il faut que le chants soit responcive 
+
+
+ajoute un crayon de modification pour le role aussi 
+
+
+maintenants je veux que tu adapte ma page connection enleve le chants se connecte avec facebook. et il doit etre connecte a la table utilisateur de sorte que lorsque on se connecte en metans son mail et mots de passe on puisse etre connecte et redirigie a ma page tableau de bord 
+
+
+maintenans a ma connection il faut que a la redirection a la page le profil doit se remplie de ses info avec un message de bienvenue 
+
+les modification doit se faire dans le login et le menu vue que ma page profil si trouve 
+
+
+
+il manque plus que la partie qui detail le profil le formulaire se remplie des informations demmande 
+
+je veux que les info soit éditable 
+
+
+APPLIQUE TOUT LES MODIFICATION NESSESAIRE POUR QUE SA PASSE 
+
+
+NON JE VEUX GARDE MES CRAYON AU CLIC DESSU UN AUTRE FORMULAIRE DE MODIFICATION DOIT SAFFICHER POUR POUVOIRE EDITE 
+
+PAS ET AJOUTER UN STYLE PLUS PROFETIONNEL 
+
+
+j'arrivez pas a modifier le clic ne passe pas 
+
+
+OUI CORIGER LES ERREUR CAS JE VEUX QUE LES UTILISTATEUR EST DES CHANTS DONS IL SON AUTORISER A AVOIRE ACCESS L'ADMIN DABORD A ACCESS A TOUT LES PAGES
+
+
+OUI JE VEUX QUE ON FASSE POUR ADMINISTRATEUR D'abord 
+
+
+et pour les autres on afficher que les pages lui concernants 
+
+
+je veux que tu corriger cette erreur d'affichage d'abord 
+
+
+je veux me connecte en tend que admin pour avoire access a tout mes page mes la connection ne passe pas et je n'arive pas alors a avoire access aux page 
+
+
+pas besoin que sa soit en minuscule 
+
+dans ma page login j'apuis sur connecte rien ne se passe aucune reation j'arrive pas a me connecte 
+
+ corecte mon code d'acces est corecte le role est correcte mes je reste toujours su ma page login aucune redirection 
+
+
+
+mes quants j'ouvre dautres page comme liste on  me renvoyer sur la page connection 
+
+
+oui mes je veux pas vérifier a chaque fois l'acces donc je veux que on fasse d'autre page Menu un pour enseignants ou il a acces a la partie enseignants disponibilite et emploits du temps avec tableaux de bord ses deux chants seulements et pour responsable pedagogique il a access a tout sauf se de liste compte actif et ajouter un compte 
+
+puis l'admin a acees a tous 
+
+
+je pouvoir me conecter pas exemple en tends que admin et avoire access a tout je veus pas clique sur une autre page pas exemple liste et on me demande de me reconnecter 
+
+
+
+JE VEUX QUE CETTE PAGE DE BIENVENUE CHANGER LA COULEUR NOIRE EN UN ROSE AVEC UNE OPACITE FAIBLE DE SORTE QUE ON PUISSE VOIRE LA VIDEO DERIERRE CHANGER LES TEXTE EN FRANçais un message de bienvenue avec deux bouton que tu va remplacer 
+pas ces  chants present de recherche de mail pas deux bouton un de connection et un autre d'inscription 
+
+
+soit une page a part mes que lorsque je clic sur connection de ma page bienvenue il s'afficher au dessus 
+
+la partie s'enregistre il faut que sa afficher pareil comme le login mes avec un style qui ten pluto ves du bleu et lorsque on enregistre un nouvou utilisateur le statut inactif luis est 
+atribuer de sorte que tends que l'administrateur na pas changer le statut il ne peut pas se connecter 
+
+
+après création du compte je doit etre rediriger sur le formulaire de connection avec un message disants votre requette est en cours de traitements le temps que l'administrateur valide
+et temps que le statut nes pas actif il ne doit pas pouvoire se connecter 
+ 
+
+IL DOIT PLUTO ETRE REDIRIGER VES LE FORMULAIRE DE CONNECTION DE MA PAGE DE BIENVENUE AVEC LES MESSAGE CONCERNE 
+
+
+faudrais que le role lors de la conection soit mis null seule l'admin aura la possibilite de lui atribuer un statut 
+
+SI LE ROLE ET LE STATUT ACTIF NA PAS ENCORE ETE ATRIBUER IL FAUT QUE L'orsque il essayer de se connecte l'acces lui est refuse avec le meme message d'attente 
+si tout est ok alors il est diriger ves la page tableau de bord 
+
+lorsque je clic sur se connecte sa doit me diriger sur le page tableau de bord si ses l'admistrateur et non sur la page login cas je les supprimer
+si tout ces info sont corecte le statut est active et remet la couleur noire de la page de bienvenue 
+
+
+mes le formulaire de connection au clic disparet au lieu d'afficher les info a meme tands et ma page bienvenue nactualise pas vite les modification 
+
+
+ma page compte actif n'actualise pas vite les donnée pour les visualises pas les données 
+
+une actualisation rapide ajax 
+
+
+la page api est rapide mes la liste ne se charge pas vite l'affichage il ya un processus de chargement qui ne fait tourne 
+
+
+
+VUE QUE IL N4YA PAS DE GRAFE RELIE A EU ON PEUT SE DEBARASER DE SES FICIER UNUTILE 
+
+
+ 
+l'erreure a été coriger mes mon tableau de bord nes plus bien centre les info ne couvre plus tout l'espace 
+
+les information son trop éloigne du menu deroulant or il doive etre proche ses pas la quil commence 
+
+****
+oui corriger tout automatiquement 
+***
+
+
+toujour rien se espace mis en rouge doit etre comble donc il faut bien elargie les info les  contenaire 
+
+voici comment doit etre mon tableau de bord 
+
+après avoire déplacer le menu avent le doctype ses pour sa que ma page tableau de bord est toujours pareil 
+
+donc il faut remetre les position style telle que elle était vue que elle ne sont pas la cause cas il est toujours eloigner 
+
+et il ya des chants qui ne sont pas visible 
+
+
+toujours pareil et sa fait que j'ai des info a droite il sont pas visble 
+
+les information son trop éloigne du menu deroulant or il doive etre proche ses pas la quil commence après avoire déplacer le menu avent le doctype ses pour sa que ma page tableau de bord est toujours pareil 
+
+si c'est une erreure corriger la dans le cas contraire il nes pas profetionnel que elle s'afficher sur ma page 
+
+vérifier et fait pareil pour tout mes autres page 
+
+
+oui les donnee du role son nulle donc ajouter un caractere comme tire pas exemple pour coriger l'erreure 
+
+
+maintenant il faut pouvoire se déconecter via le bouton se déconecter dans le formulaire ou supprimmer le compte et après ses deux opération on est rediriger ves la page de bienvenue 
+
+que a chaque connections un message de bienvenue .... 
+
+il faut crée un autre type d'acces pour étudiants il doit avoire acces que a la page emploits du temps étudiants et il faut enleve l'access au tableau de bord a l'enseignants 
+
+
+
+QUANTS JE CLIQUE SUR LE BOUTON SE CONNECTE DE MA PAGE DE BIENVENUE LE FORMULAIRE DE CONNECTION QUI SORT L'orsque je clic sur crée un compte il faut qu'il ouvre le formulaire de 
+sinscrire et non qu'il m'envoyer sur une autre page 
+
+
+enleve le chants inscription google inscription facebook et connection google 
+
+
+ajouter un chants numero de telephone dans le chants inscription 
+
+
+dans les chants mots de passe ajoute un oeil pour voire l'emplois du temps
+
+
+
+maintenans l'orsque je clic sur mots de passe oublié il faut m'afficher un autre formulaire ou on me demandera le mail ou le numéro lorsqu'il clique sur suivents  si sa coresponds aux info dans la base de donnée deux chants aparet nouveaux mots de passe et valide le nouveaux mots de passe en cliquants 
+sur connecte le mots de passe est changer et il est automatiquement rediriger ves le formulaire de connection pour se connecter 
+
+
+maintenants lorsque j'éfectuer ma premiere connection en tends que etudiants ou enseignants un formulaire de renseignements pour des info de plus qui sera remplie dans les tables spécifiques selon selui conecter , formulaire etudiants tire de la table etudiants et formulaire enseignant table enseignants 
+
+
+
+
+
+JE veux que après enregistrement d'un nouveaux etudiants sa doit me rédirigie ves la liste avec un message de success magnifique pofetionnel 
+
+
+après supretion aussi la page doit s'actualisé sen rechargement aussi après modification 
+
+apres modification le tableau ne s'actualise pas je suis oblige de restore manuellement et aussi après supretion aussi utilise une methode ajax pour faire sa automatiquement 
+
+
+
+
+maintenants lorsque j'éfectuer ma premiere connection après que mon compte a été aprouver pas l'administrateur ou inscription  en tends que etudiants ou enseignants un formulaire de renseignements pour des info de plus qui sera remplie dans les tables spécifiques selon selui conecter , formulaire etudiants tire de la table etudiants et formulaire enseignant table enseignants 
+enseignant
+Développer/Réduire
+Colonnes Colonnes
+Nouvelle colonneNouvelle colonne
+ColonneemailES (varchar, nullable)
+ColonnegradeES (varchar, nullable)
+ColonneidES (PRI, int)
+ColonnematriculeES (UNI, varchar, nullable)
+ColonnenomES (varchar, nullable)
+ColonneprenomES (varchar, nullable)
+ColonnetelES (varchar, nullable)
+Développer/Réduire
+Index Index  Structureetudiant
+Développer/Réduire
+Colonnes Colonnes
+Nouvelle colonneNouvelle colonne
+ColonneadresseETU (varchar, nullable)
+ColonnedateETU (date, nullable)
+ColonneemailETU (varchar, nullable)
+ColonneidETU (PRI, int)
+ColonneidPM (MUL, int)
+ColonnematriculeETU (varchar, nullable)
+ColonnenomETU (varchar, nullable)
+ColonneprenomETU (varchar, nullable)
+ColonnesexeETU (varchar, nullable)
+ColonnetelETU (varchar, nullable)
+Développer/Réduire
+Index Index
+
+PRENDS EXEMPLE SUR MES FORMULAIRE ENSEIGNANTS ET ETUDIANTS et je doit remplie les chants qui ne sont pas encore disponible 
+
+
+
+
+il faut que les liste comme grade soit en deroulants et vue que chaque table est relie a la table utilisteur enseignants et utidiants on peut se servire de se chemain pour permetre de faire des enregistrements dans la base de donnée du concerner cas actuellement lors de la validation rien ne s'enregistre 
+
+
+
+pour etudiants il ya des chants qui manque comme sexe et matricule 
+
+avec adresse aussi ne s'afficher pas et il faut que après renseignements de l'info la table utilisateur garde l'id soit enseignants soit , etudiants afin que seule les info le concernain s'afficher sur tout les page dons il a access 
+
+
+au page dons il a access enseignants ses disponibilite et emploits du temps enseignants pour etudiants ses emploi du temps enseignants 
+
+mes l'administrateur lui peut voire les info de tout le monde et le chants de complete les info de etudiants il manque les chants filliere groupe Matricule :
+Nom :
+Prénom :
+Email :
+ou.....@gmail.com
+Groupe :
+Niveau :
+Filière :
+Téléphone :
++225.......01
+Adresse :
+Entrez votre adresse complète
+Date de naissance :
+
+jj/mm/aaaa
+Sexe :
+
+-- Choisir --
+
+
+faudrais que les chants a complete coresponds a se du formulaire ajout etudiants que j'ai 
+
+
+mes l'administrateur n'a toujour pas access a l'emploits du temps de etudiants et enseignants or il doit avoir access a tout cas il a le role type ADMIN 
+
+FAUDRAIS QUE L'enseignants renseigne et ne voir que ses disponibilite aussi 
+
+mes l'enseignants doit pouvoir accede a son emplois du temps aussi 
+
+mais quants je me connecte en tends que enseignants il n'a pas access coriger pour que il puisse avoire access a son emplois du temps 
+
+MAINTENANS FAUDRAIS QUE si je recherche son emplois du temps sa afficher que selui qui le concerne pareil pour la liste disponibilite qui aparet au clic faut que sa afficher que selui qui le concerne 
+
+oui l'etudiants ne doit voir que lui sont emplois du temps grace a sa filiere groupe 
+
+utilise juste le filtrage de la page recherche comme pour enseignants pour affficher l4EMPLOI DU TEMPS DE L'etudiants 
+
+au formulaire de remplissage de info de plus d'etudiants il faut enregistre les info des chants promotion choisi filliere niveau groupe 
+
+
+
+
+
+je veux que tu ajouter un chants deroulants avec les role dans la page inscription qui est dans ma page bienvenue pour que on puisse choisir le role des l'inscription
+
+
+
+enleve responsable dans les roles
+
+
+
+Maintenants l'orsque il ya un mail ou un numero déja utilise pas un utilisateur dans la base de donnée et que lorsque l'inscription d'un utilisateur ses meme valeur son entre un message d'allerte est signifie pas besoin de me rediriger sur une autre page
+
+
+
+un modale de message d'allerte sur le meme formulaire d'inscription 
+
+
+
+L'ORSQUE L'info nes pas corecte sa me renvoire au clic sur une page register qui existe pas au lieux d'avoire un message d'alert 
+
+
+
+lorsque je faire une nouvelle inscription avec un mail déja utilise sa m'envoyer pas de message d'alerte sa me connecte directement 
+
+f'audrais que le formulaire ne disparet pas il doit reste 
+
+
+
+IL FAUDRAIS AUSSI GARDE LES CHANTS VALIDE DEJA REMPLIE TOUJOURS REMPLIE ET VIDE SE NON VALIDE 
+
+
+lorsque je recharge ma page il faut que la les chants se vide et que le formulaire n'apparet pas aussi 
+
+
+j'actualise mes le formulaire revien toujours 
+
+
+POUR LE VOLER COMPLETE les informations il ya des chants qui on été déja remplie mes que mon demande de remplie encore 
+
+
+ses toujours pareil pas exemple le numméro de téléphone est déja fournie mes on me demande encore le numéro de téléphone 
+
+dans le formulaire de renseignement de plus il faut juste enleve le chants numéro de téléphone vue que il est déja prérenplie a l'inscription 
+
+LORSQUE J'ai utilise un mail existent pour crée un compte le message d'alerte était confue il ma signifier que cétait le numéro or cétait le mail donc corige sa et ajoute le changements de couleur du chants pour signifie le chants concerne aussi 
+
+
+
+DANS MA LISTE ENSEIGNANTS je n'arrive pas a supprimer un enseignants 
+
+
+
+LE SOUCIS DU CHANTS VIDE VIEN DU RENSEIGNEMENTS ET DE LA RECUPERATION DES INFO lors de la premiere connection les info du numéro de téléphone entre nes pasz recupere 
+
+
+
+maintenants je veux que dans la liste voir tout les disponibilite des sales faudrais que dans la liste on voyer le nom de la salle et le nom du compus et les chants filtre de recherche doit passe
+
+
+les filtres jours et chrono horaire ne passe pas 
+
+
+mes le chants créneau en modale selection avec des option et fait pareil pour le bouton disponibilite dans la liste salle 
+
+
+je veux que au lieux de l'id de la salle sa afficher le non de la salle et au lieu de l'id de la seance on mets la filiere (informatique L1 A) 
+
+
+maintenans aporte les meme modification aux bouton tout les disponibilite et le bouton sisponibilite de la salle seule dans la ligne ou on clique sur le bouton de mon fichier liste salle 
+
+voir si mes filtre son opérationnelle aussi 
+
+les filtre jours crauneaux et statut ne passe pas et les filiere ne son pas afficher dans la liste disponibilite pour une salle spécifique 
+
+les filtre chreneaux et statut dans la liste toute les disponiblite du bouton tout les disponibilites  ne passe pas et dans la liste une disponibilite faudrais metre dans les chants en hauts le nom de la saale et le nom du campus 
+
+'une seance l'orsque je clic dans un chants ne recupere pas pour afficher les donnée recupere dans leur chants corespondants pour pouvoir modifier et valide avec ma procédure concerne que j'ai crée en base de donnée qui s'appele 
+
+modifier le style du formulaire de modification agrandire les selecte et redui la tail des info a l'interieur 
+
+
+
+
+le modale de modification qui aparet quants je clic sur le modale de choix qui recupere les données de la seance a modifier ou supprimer , mes chants de mon formulaire de modification n'afficher pas les donnée rr 
+
+j'ai supprimer maintenans je veux que les chants de modification se remplie des donnée afin que je puisse visualise avents de supprimer 
+
+
+
+rien n'affiche meme le chants date n'aparet pas il est sence etre la sen possibilite de modification, et vue que les chants afficher que les données disponibles pour une période et d'autre contrainte il faut que malgre sa les chants se remplie des info de la seance selectionne 
+
+
+
+il faut que les chants se remplie pas defaut meme si les info tire des get disponibilite son remplie dans les chants, il faut afficher les donnée selectionne meme si elle ne sont plus disponible et la date n'aparet comme pour l'heure la date doit etre charger vue que dans le modale de choix tout les donnée sont corectement recupere et afficher 
+il faut que les get_disponibilite n'empeche pas le chargements des données il faut vérifier que les id son bien corecte les meme id de l'afficherge via la recherche 
+
+
+
+
+toujours pareil vérifier si le modale ajax ou le JS recupere et remplie , afficher dans les chants les donnée recupere oubient si le css ne bloque pas l'affichage oubien ajoute un debug pour savoir pourquoi les chants ne sont toujours pas remplie des info 
+prends exemple sur les id qui ont permire de recupere les donnée et afficher dans le formulaire d'option pour coriger le problème 
+
+
+coriger tout automatiquement 
+
+
+
+pour quoi ne pas recupere les données qui sont dans le modale de choix pour l'afficher dans les chants de modification 
+cas les info que sa afficher dans les chants son les données des get disponibilite au lieux d'afficher les  données de la seance selectionne  d'abord avec possibilite de modifier via se disponible a cette date vue que la date doit etre recupere et afficher 
+
+
+
+Tu as parfaitement raison, et c’est LA meilleure pratique pour l’expérience utilisateur :
+> Il faut TOUJOURS pré-remplir les champs du modal de modification avec les données de la séance sélectionnée (celles du modal de choix),
+> puis, éventuellement, permettre à l’utilisateur de choisir une autre valeur parmi les disponibilités actuelles (chargées par AJAX).
+Pourquoi ce comportement est-il essentiel ?
+L’utilisateur doit voir ce qu’il a sélectionné, même si la valeur n’est plus disponible dans la base.
+Les listes AJAX (disponibilités, promotions, etc.) servent à proposer des alternatives, mais ne doivent JAMAIS effacer la valeur d’origine.
+La date doit TOUJOURS être affichée, car elle fait partie de la séance sélectionnée.
+Comment faire (la logique idéale) ?
+Quand tu ouvres le modal de modification :
+Remplis TOUS les champs avec les données de la séance sélectionnée (celles du modal de choix).
+Pour chaque <select>, si la valeur n’est pas dans la liste AJAX, ajoute-la dynamiquement (avec ensureOption).
+Ensuite, l’utilisateur peut modifier la valeur si besoin, en choisissant une autre option dans la liste.
+
+
+
+
+MAINTENANTS Lors de l'ouverture du modale il faut que les info afficher dans le modale de suppretion soit tire du modale de choix quants je clic sur supprimer 
+
+
+il manque de remplie le chants equipement et date 
+
+
+il faut recupere l'id de la promotion de la cellule pour l'affiche dans le modale de choix, le nom de la promotion afficher aussi dans le modale de choix 
+
+
+ajouter dans le modale de choix un gants promotion aussi 
+
+supprimer les troix modale formulaire choix , modificetion et suppretion inci que les scripte associer qui aparet aux clic dans un chants 
+
+maintenants changer le tyle des formulaire ajoute des iconne couleur agrandir les chants du formulaire de modification et reduire les ecriture 
+
+
+faut reduire la tail d'es formulaire et les ecriture doit etre en noire sur un fonds blanc pour etre visible et rends les formulaire responsive 
+
+changer le style du formulaire de génération 
+
+faudrais afficher dans les modale de choix de modification et de suppretion la promotion aussi 
+
+le nom de la promotion n'est pas dans le chants ou en clic mes en revanger est celle actualise mors de la recherche 
+
+
+
+maintenants il faut que le chants selectionne promotion afficher la promotion concerner s'en possibilite de modification 
+
+
+il faut que les info de léquipement recupere  aparet dans le chants et aussi le statut pas d'effaut doit etre prévue 
+
+
+enleve la partie ou il est écrire détail suplémentaire 
+
+il manque plus que l'équipement soit afficher dans les modale aussi choix modification et suppretion et le statut doit etre pas défaut prévue avec possibilite de changer en annuler ces tout donc pas de statue inconue pas défaut toujours prévue 
+
+
+
+
+!{success: true, data: Array(2)}
+data
+: 
+Array(2)
+0
+: 
+couleur_fond
+: 
+"#E6E6FA"
+date_seance
+: 
+"2025-07-25"
+editable
+: 
+1
+equipements
+: 
+"NASCO (Fonctionnel)"
+heure_debut
+: 
+"08:00:00"
+heure_fin
+: 
+"12:15:00"
+idCR
+: 
+5
+idEPLTPS
+: 
+53
+idES
+: 
+8
+idSL
+: 
+12
+id_seance
+: 
+104
+jour_semaine
+: 
+"Vendredi"
+nom_cours
+: 
+"POLITIQUE"
+nom_enseignant
+: 
+"BELEM FADILATOU"
+nom_salle
+: 
+"SALLE247"
+statut
+: 
+"prévu"
+type_seance
+: 
+"temporaire" il faut afficher tout ces info dans le modale de choix 
+
+
+
+
+
+
+JE veux que mes chants après affichage des donnée actuel on affiche la possibilite de changer ces donnée en fonction de  la promotion date afficher et plage d'heure et de l'enseignants la liste que des salle disponible et  les équipements on doit avoire un filtre qui affiche que les équipement de cette salle les info sont tire de la table diponibilite salle implemente tout les corection nécessaire mes ne changer pas la logique d'affichage de mes formulaire 
+
+
+
+
+faudrais que le chants équipement lui auusi affiche pas défaut un équipement de la salle aussi meme si pas disponible 
+
+
+
+mon bouton enregistre nes pas actif pour valide la modification quant je clic le modala disparet et le modale rend le responsive 
+
+
+
+pourquoi ne pas modifier la structure déja en place au lieux de la remplace 
+
+
+l'id de la promotion na pas été garde elle doit etre recupere et la plage d'heure doit etre aussi recupere 
+
+
+le chants id nes toujours pas recupere il faut que l'id soit disponible depuis la seance du tableau recupere et puis envoyer aux modale de choix pour en fin aux modale de modification 
+
+*
+
+il faut enleve le chants chréneau vue que il ya des chants plage de date 
+
+lors de la recherche d'une seance definitive l'id de la promo est recupere et afficher au niveau du chants niveaux donc l'orsque ses une seance temporaire faudrai que sa recupere aussi pour afficher 
+
+
+pour la recherche d'une seance défitive l'idPM recupere et le nom est déja afficher mes ses pour la recherche d'une seance temporaire qui n'afficher pas 
+
+
+
+les recherches se fait avec l'id promotion mes la reponse n'afficher pas l'id de la promotion
+
+
+oui et faut que le nom afficher dans le chants du tableau ou il ya niveau 
+
+
+
+sa affiche pas lorsque ses une seance temporaire mes sa afficher quant ses définitive sa afficher 
+
+
+oui en te pasen sur la cas de la recherche de seance definitive 
+
+
+
+maintenanst que l'id de la promo est bien recupere et disponible l'orsque on clic sur les chants aucupe que le modale de choix afficher il faut qu'il recupere les donnée afin qu'il soit  recupere a l'heure tout pas la modale de modification 
+at afficher dans les chants afin que on puisse visualise avents d'aporte des modifications et il faut que les valeurs soit recupere aussi pour le modale de suppretion aussi 
+
+
+
+
+IL FAUT REDIMENTIONNER LE FORMULAIRE DE MODIFICATION AMELIORE LE STYLE REDUI LE FORMULAIRE MES SENS CHANGER LA LOGIQUE 
+
+
+
+
+je veux que mes chants de modification afficher dans les options de choix que les info disponible a la date choisi au chreneau hauraire voici comment je veux que sa fonctionne.
+
+promotion chants non modifiable, date et heure debut heure fin choisir affichage des enseignants disponible a cette date et plage d'heure et aux choix de l'enseignants affichage dans les option 
+les cours que l'enseignants a fournie dans sa disponibilite qui sont encore disponible, maintenans dans les option de choix de salle lui afficher dans ces options aussi recupere via disponibilite salle les salle disponible a cette date et plage d'heure 
+mes sens changer la logique de chargemant des données dans les chants qui est déja présent 
+
+vérifier les nom, les id dans mon fichier sql de ma base de donnée pour coriger les potentiel erreure d'id 
+
+oui mes juste pour info les disponibilite afficher enseignants, cours paraport a l'enseignats et la promo choisir pour la plage de date et plage  d'heure sont tire de la table disponibilite enseignants (disponibilite_es) et pour les salle disponibilite salle (disponibilite_slt) pour équipement afficher tout les équipement de la salle pas besoin de vérifier une disponibilite pour l'équipement 
+
+
+
+donc enleve alors le chants date debut et fin et la logique d'enregistrement et de chargements de la plage d'heure balance le dans le chants créneaux 
+
+
+dans mon formulaire de modification il faut que les chants enseignants afficher que les enseignants d'isponible a cette date et plage d'heure pour et la promotion pareil pour la cours mes en plus selon l'enseignants 
+mes sens changer la logique de chargemant des données dans les chants qui est déja présent 
+ 
+
+je veux que tu agrandir les chants de recherche (filtre) et reduire les ecriture a l'interieur(option) @emploi_de_temps.php se fichier les modale de disponibilite qui sont dans ma page (disponibilite enseignants et salle )
+
+
+
+je veux 3 chants en haut qui montre le nombre de disponibilite avec statut disponible et un autre avec statut indisponible et un chants pour montre le total des disponibilite 
+
+
+ajouter des iconne en mouvement stylyse et profetionel et aussi les deux autres chants doit afficher le nombre de disponibilite avec statut disponible ou indisponible 
+
+
+reduire les chants et faut que il afficher le resulta bien recupere dans la table disponibilite 
+
+ajoute des comentaire bien claire au niveau des style pour que je sache qui fait quoire 
+
+il faut ajouter des chants avent le tableau emploi du temps qui montre le nombre de seance temporaire tire de la table seance temporaire et un chants pour le nombre de seance définitive tire de la table seance et deux autres chants pour le nombre de disponibiite enseignants disponible et un autres nombre de disponibilite enseignants indisponible 
+
+
+sa supprimer bien mes ses le message d'erreure dans l'api qui s'afficher qui dérenger, enleve le ou corriger 
+
+
+QUEL PARAMETRE MANQUE QUI CAUSE CETTE ERREURE 
+
+jusqua present rien ne passe il faut recupere l'id de la seance depuis le modale de choix d'option  
+
+
+ajouter un debug pour savoire ces quelle parametre qui manque 
+
+
+IL FAUT QUE LE TYPE ET LE STATUT DE SEANCE SOIT RECUPERE AUSSI DU MODALE DE CHOIX POUR ETRE ENVOYER AUX MODALE DE SUPPRETION AUSSI 
+
+
+

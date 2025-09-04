@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test des Étudiants</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 20px; 
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-section { 
+            margin: 20px 0; 
+            padding: 15px; 
+            border: 1px solid #ddd; 
+            border-radius: 5px; 
+            background: #fafafa;
+        }
+        .success { 
+            background-color: #d4edda; 
+            border-color: #c3e6cb; 
+            color: #155724;
+        }
+        .error { 
+            background-color: #f8d7da; 
+            border-color: #f5c6cb; 
+            color: #721c24;
+        }
+        button { 
+            padding: 10px 15px; 
+            margin: 5px; 
+            cursor: pointer; 
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        pre { 
+            background: #f8f9fa; 
+            padding: 10px; 
+            border-radius: 3px; 
+            overflow-x: auto; 
+            border: 1px solid #e9ecef;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>👨‍🎓 Test des Étudiants</h1>
+            <p>Vérification des opérations CRUD des étudiants</p>
+        </div>
+        
+        <div class="test-section">
+            <h3>🌐 Test de Connexion</h3>
+            <button onclick="testConnection()">Tester la connexion</button>
+            <div id="connection-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>📊 Test de Récupération d'Étudiant</h3>
+            <input type="number" id="etudiant-id" placeholder="ID de l'étudiant" style="width: 100px;">
+            <button onclick="testGetEtudiant()">Récupérer l'étudiant</button>
+            <div id="get-etudiant-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>✏️ Test de Modification d'Étudiant</h3>
+            <button onclick="testModifierEtudiant()">Tester la modification</button>
+            <div id="modifier-etudiant-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>🚀 Test Complet</h3>
+            <button onclick="testAll()">Lancer tous les tests</button>
+            <div id="all-result"></div>
+        </div>
+    </div>
+
+    <script>
+        function displayResult(elementId, data, isError = false) {
+            const element = document.getElementById(elementId);
+            element.className = isError ? 'error' : 'success';
+            element.innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+        }
+
+        function testConnection() {
+            fetch('test_all_connections.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('connection-result', data, !data.success);
+                })
+                .catch(error => {
+                    displayResult('connection-result', {error: error.message}, true);
+                });
+        }
+
+        function testGetEtudiant() {
+            const id = document.getElementById('etudiant-id').value;
+            if (!id) {
+                alert('Veuillez entrer un ID d\'étudiant');
+                return;
+            }
+
+            fetch(`get_etudiant.php?id=${id}`)
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('get-etudiant-result', data, data.error);
+                })
+                .catch(error => {
+                    displayResult('get-etudiant-result', {error: error.message}, true);
+                });
+        }
+
+        function testModifierEtudiant() {
+            const testData = {
+                idETU: 1, // Utiliser un ID existant
+                matriculeETU: 'TEST' + Date.now(),
+                nomETU: 'Test Nom',
+                prenomETU: 'Test Prénom',
+                emailETU: 'test@test.com',
+                telETU: '0123456789',
+                adresseETU: 'Adresse test',
+                niveauPM: 'L1',
+                fillierePM: 'INFORMATIQUE',
+                groupePM: 'A'
+            };
+
+            fetch('modifier_etudiant.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(testData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                displayResult('modifier-etudiant-result', data, !data.success);
+            })
+            .catch(error => {
+                displayResult('modifier-etudiant-result', {error: error.message}, true);
+            });
+        }
+
+        function testAll() {
+            const results = {};
+            
+            // Test de connexion
+            fetch('test_all_connections.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    results.connection = data;
+                    return fetch('test_all_connections.php?action=tables');
+                })
+                .then(response => response.json())
+                .then(data => {
+                    results.tables = data;
+                    displayResult('all-result', results, false);
+                })
+                .catch(error => {
+                    displayResult('all-result', {error: error.message}, true);
+                });
+        }
+
+        // Test automatique au chargement de la page
+        window.onload = function() {
+            console.log('👨‍🎓 Démarrage des tests étudiants...');
+            testConnection();
+        };
+    </script>
+</body>
+</html> 

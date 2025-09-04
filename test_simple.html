@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Simple - API et Modals</title>
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Test Simple - API et Modals</h1>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Test API</h3>
+                <button class="btn btn-primary" onclick="testAPI()">Test API GET</button>
+                <div id="api-result" class="mt-3"></div>
+            </div>
+            
+            <div class="col-md-6">
+                <h3>Test Modals</h3>
+                <button class="btn btn-success" onclick="testModalVoir()">Test Modal Voir</button>
+                <button class="btn btn-warning" onclick="testModalModifier()">Test Modal Modifier</button>
+            </div>
+        </div>
+        
+        <div class="row mt-4">
+            <div class="col-12">
+                <h3>Test Boutons AJAX</h3>
+                <button class="btn btn-info btn-sm voir-btn" data-id="1" title="Voir les détails">
+                    <i class="fas fa-eye"></i> Voir (ID=1)
+                </button>
+                <button class="btn btn-warning btn-sm modifier-btn" data-id="1" title="Modifier">
+                    <i class="fas fa-edit"></i> Modifier (ID=1)
+                </button>
+                <button class="btn btn-danger btn-sm supprimer-btn" data-id="1" title="Supprimer">
+                    <i class="fas fa-trash"></i> Supprimer (ID=1)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Voir Compte -->
+    <div class="modal fade" id="voirCompteModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Détails du Compte</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Nom:</strong> <span id="voir-username"></span></p>
+                    <p><strong>Email:</strong> <span id="voir-email"></span></p>
+                    <p><strong>Type:</strong> <span id="voir-type"></span></p>
+                    <p><strong>Statut:</strong> <span id="voir-statut"></span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Modifier Compte -->
+    <div class="modal fade" id="modifierCompteModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modifier le Compte</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="modifierCompteForm">
+                        <input type="hidden" id="modifier-id" name="id">
+                        <div class="form-group">
+                            <label>Nom d'utilisateur</label>
+                            <input type="text" class="form-control" id="modifier-username" name="username">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" class="form-control" id="modifier-email" name="email">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-primary" onclick="sauvegarderModifications()">Enregistrer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Test API
+        function testAPI() {
+            $('#api-result').html('Test en cours...');
+            
+            $.ajax({
+                url: 'api_comptes.php',
+                type: 'GET',
+                dataType: 'json',
+                success: function(response) {
+                    $('#api-result').html('<div class="alert alert-success"><pre>' + JSON.stringify(response, null, 2) + '</pre></div>');
+                },
+                error: function(xhr, status, error) {
+                    $('#api-result').html('<div class="alert alert-danger">Erreur: ' + error + '<br>Réponse: ' + xhr.responseText + '</div>');
+                }
+            });
+        }
+
+        // Test Modal Voir
+        function testModalVoir() {
+            $('#voir-username').text('Test Utilisateur');
+            $('#voir-email').text('test@example.com');
+            $('#voir-type').text('Administrateur');
+            $('#voir-statut').html('<span class="badge badge-success">Actif</span>');
+            
+            $('#voirCompteModal').modal('show');
+        }
+
+        // Test Modal Modifier
+        function testModalModifier() {
+            $('#modifier-id').val('999');
+            $('#modifier-username').val('Test Utilisateur');
+            $('#modifier-email').val('test@example.com');
+            
+            $('#modifierCompteModal').modal('show');
+        }
+
+        // Initialisation des boutons AJAX
+        $(document).ready(function() {
+            console.log('Initialisation des boutons AJAX...');
+            
+            // Voir
+            $(document).on('click', '.voir-btn', function(e) {
+                e.preventDefault();
+                var id = $(this).data('id');
+                console.log('Clic sur voir-btn, ID:', id);
+                
+                $.ajax({
+                    url: 'api_comptes.php',
+                    type: 'GET',
+                    data: { id: id },
+                    dataType: 'json',
+                    success: function(data) {
+                        if (data.success && data.comptes && data.comptes.length > 0) {
+                            var compte = data.comptes[0];
+                            $('#voir-username').text(compte.nom + ' ' + compte.prenom);
+                            $('#voir-email').text(compte.email);
+                            $('#voir-type').text(compte.role);
+                            $('#voir-statut').html('<span class="badge badge-success">' + compte.statut + '</span>');
+                            $('#voirCompteModal').modal('show');
+                        } else {
+                            alert('Compte non trouvé');
+                        }
+                    },
+                    error: function() {
+                        alert('Erreur lors du chargement');
+                    }
+                });
+            });
+
+            // Modifier
+            $(document).on('click', '.modifier-btn', function(e) {
+                e.preventDefault();
+                var id = $(this).data('id');
+                console.log('Clic sur modifier-btn, ID:', id);
+                
+                $.ajax({
+                    url: 'api_comptes.php',
+                    type: 'GET',
+                    data: { id: id },
+                    dataType: 'json',
+                    success: function(data) {
+                        if (data.success && data.comptes && data.comptes.length > 0) {
+                            var compte = data.comptes[0];
+                            $('#modifier-id').val(compte.idUtilisateur);
+                            $('#modifier-username').val(compte.nom + ' ' + compte.prenom);
+                            $('#modifier-email').val(compte.email);
+                            $('#modifierCompteModal').modal('show');
+                        } else {
+                            alert('Compte non trouvé');
+                        }
+                    },
+                    error: function() {
+                        alert('Erreur lors du chargement');
+                    }
+                });
+            });
+
+            // Supprimer
+            $(document).on('click', '.supprimer-btn', function(e) {
+                e.preventDefault();
+                var id = $(this).data('id');
+                console.log('Clic sur supprimer-btn, ID:', id);
+                
+                if (confirm('Voulez-vous vraiment supprimer ce compte ?')) {
+                    $.ajax({
+                        url: 'api_comptes.php',
+                        type: 'DELETE',
+                        data: { id: id },
+                        dataType: 'json',
+                        success: function(response) {
+                            alert(response.message);
+                        },
+                        error: function() {
+                            alert('Erreur lors de la suppression');
+                        }
+                    });
+                }
+            });
+        });
+
+        function sauvegarderModifications() {
+            alert('Fonction sauvegarderModifications appelée');
+            $('#modifierCompteModal').modal('hide');
+        }
+    </script>
+</body>
+</html> 

@@ -1,0 +1,236 @@
+Requête reçue à 2025-06-18 04:14:41
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L1
+    [groupe] => B
+)
+
+Données nettoyées:
+Filière: INFORMATIQUE
+Niveau: L1
+Groupe: B
+Requête reçue à 2025-06-18 04:14:43
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L1
+    [groupe] => B
+)
+
+Données nettoyées:
+Filière: INFORMATIQUE
+Niveau: L1
+Groupe: B
+Requête reçue à 2025-06-18 04:14:43
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L1
+    [groupe] => B
+)
+
+Données nettoyées:
+Filière: INFORMATIQUE
+Niveau: L1
+Groupe: B
+Requête reçue à 2025-06-18 04:14:47
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L1
+    [groupe] => B
+)
+
+Données nettoyées:
+Filière: INFORMATIQUE
+Niveau: L1
+Groupe: B
+Requête reçue à 2025-06-18 04:15:33
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Données nettoyées:
+Filière: INFORMATIQUE
+Niveau: L2
+Groupe: B
+Requête reçue à 2025-06-18 23:18:45
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-18 23:18:55
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:43:21
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:43:24
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:43:24
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:43:25
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:43:28
+POST data: Array
+(
+    [filiere] => INFORMATIQUE
+    [niveau] => L2
+    [groupe] => B
+)
+
+Requête reçue à 2025-06-19 08:51:02
+POST data: Array
+(
+    [fillierePM] => INFORMATIQUE
+    [niveauPM] => L2
+    [groupePM] => B
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-06-19 08:52:36
+POST data: Array
+(
+    [fillierePM] => DROIT
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-06-19 09:18:16
+POST data: Array
+(
+    [fillierePM] => DROIT
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-06-28 22:30:12
+POST data: Array
+(
+    [fillierePM] => DROIT
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-06-28 22:30:17
+POST data: Array
+(
+    [fillierePM] => DROIT
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-06-28 22:30:17
+POST data: Array
+(
+    [fillierePM] => DROIT
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-07-15 16:26:51
+POST data: Array
+(
+    [fillierePM] => SCIENCE ECONOMIQUE
+    [niveauPM] => L1
+    [groupePM] => A
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+
+Requête reçue à 2025-07-30 23:51:21
+POST data: Array
+(
+    [fillierePM] => INFORMATIQUE
+    [niveauPM] => L3
+    [groupePM] => C
+    [heureDebut] => 08:00
+    [heureFin] => 09:00
+    [jourSemaine] => Array
+        (
+            [0] => Lundi
+        )
+
+)
+

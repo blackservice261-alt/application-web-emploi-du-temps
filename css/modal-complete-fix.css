@@ -1,0 +1,514 @@
+/* ===== CORRECTION COMPLÈTE DES MODALES ===== */
+
+/* 1. CORRECTION CRITIQUE DU BODY:BEFORE */
+body:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+    opacity: 0.35;
+    z-index: -1 !important; /* CRITIQUE: Forcer à -1 */
+    pointer-events: none !important;
+}
+
+/* 2. HIÉRARCHIE Z-INDEX CORRIGÉE */
+.modal-backdrop {
+    z-index: 1040 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.modal {
+    z-index: 1050 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: none !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    outline: 0 !important;
+    pointer-events: auto !important;
+}
+
+.modal.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.modal-dialog {
+    z-index: 1055 !important;
+    position: relative !important;
+    width: auto !important;
+    margin: 0.5rem !important;
+    pointer-events: none !important;
+}
+
+.modal-content {
+    z-index: 1060 !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    pointer-events: auto !important;
+    background-color: #fff !important;
+    border: 1px solid rgba(0, 0, 0, 0.2) !important;
+    border-radius: 0.5rem !important;
+    outline: 0 !important;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* 3. CORRECTION DES MODALES SPÉCIFIQUES */
+#toutesDisponibilitesModal,
+#toutesDisponibilitesEnseignantsModal,
+#viewModal,
+#editModal,
+#deleteModal,
+#confirmationSuppressionModal {
+    z-index: 1060 !important;
+}
+
+#toutesDisponibilitesModal .modal-dialog,
+#toutesDisponibilitesEnseignantsModal .modal-dialog,
+#viewModal .modal-dialog,
+#editModal .modal-dialog,
+#deleteModal .modal-dialog {
+    z-index: 1065 !important;
+}
+
+#toutesDisponibilitesModal .modal-content,
+#toutesDisponibilitesEnseignantsModal .modal-content,
+#viewModal .modal-content,
+#editModal .modal-content,
+#deleteModal .modal-content {
+    z-index: 1070 !important;
+}
+
+/* 4. CORRECTION DU BODY.MODAL-OPEN */
+body.modal-open {
+    overflow: hidden !important;
+    padding-right: 0 !important;
+}
+
+/* 5. CORRECTION DES BACKDROPS MULTIPLES */
+.modal-backdrop + .modal-backdrop {
+    display: none !important;
+}
+
+/* 6. CORRECTION DES ANIMATIONS */
+.modal.fade .modal-dialog {
+    transition: transform 0.3s ease-out !important;
+    transform: translate(0, -50px) !important;
+}
+
+.modal.show .modal-dialog {
+    transform: none !important;
+}
+
+.modal-backdrop.fade {
+    opacity: 0 !important;
+    transition: opacity 0.15s linear !important;
+}
+
+.modal-backdrop.show {
+    opacity: 0.5 !important;
+    display: block !important;
+    visibility: visible !important;
+}
+
+/* 7. CORRECTION DES POINTER EVENTS */
+.modal-backdrop {
+    pointer-events: auto !important;
+}
+
+.modal {
+    pointer-events: auto !important;
+}
+
+.modal-dialog {
+    pointer-events: none !important;
+}
+
+.modal-content {
+    pointer-events: auto !important;
+}
+
+/* 8. CORRECTION DES OVERFLOWS */
+body.modal-open {
+    overflow: hidden !important;
+}
+
+.modal {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+/* 9. CORRECTION DES POSITIONS */
+.modal {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+}
+
+.modal-backdrop {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+}
+
+/* 10. CORRECTION DES DIMENSIONS */
+.modal-backdrop {
+    width: 100vw !important;
+    height: 100vh !important;
+}
+
+.modal {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* 11. CORRECTION DES ÉTATS D'AFFICHAGE */
+.modal:not(.show) {
+    display: none !important;
+}
+
+.modal-backdrop:not(.show) {
+    opacity: 0 !important;
+}
+
+/* 12. CORRECTION SPÉCIFIQUE POUR LES MODALES DE CONFIRMATION */
+#confirmationSuppressionModal,
+#confirmationSuppressionModal .modal-dialog,
+#confirmationSuppressionModal .modal-content {
+    z-index: 1070 !important;
+}
+
+/* 13. CORRECTION POUR LES TOASTS ET AUTRES ÉLÉMENTS */
+.toast {
+    z-index: 1080 !important;
+}
+
+.dropdown-menu {
+    z-index: 1030 !important;
+}
+
+.popover {
+    z-index: 1060 !important;
+}
+
+.tooltip {
+    z-index: 1070 !important;
+}
+
+.alert {
+    z-index: 1020 !important;
+}
+
+.navbar {
+    z-index: 1030 !important;
+}
+
+.sidebar {
+    z-index: 1020 !important;
+}
+
+/* 14. CORRECTION POUR LES BOUTONS ET ÉLÉMENTS INTERACTIFS */
+.btn {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.table-responsive {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.form-control {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.fas,
+.far,
+.fab {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.container,
+.container-fluid {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.card {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.row,
+.col,
+[class*="col-"] {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+.d-flex,
+.d-block,
+.d-none,
+.position-relative,
+.position-absolute,
+.position-fixed {
+    position: relative !important;
+    z-index: auto !important;
+}
+
+/* 15. CORRECTION SPÉCIFIQUE POUR LES MODALES BOOTSTRAP */
+.modal-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 1rem !important;
+    border-bottom: 1px solid #dee2e6 !important;
+    border-top-left-radius: calc(0.5rem - 1px) !important;
+    border-top-right-radius: calc(0.5rem - 1px) !important;
+}
+
+.modal-body {
+    position: relative !important;
+    flex: 1 1 auto !important;
+    padding: 1rem !important;
+}
+
+.modal-footer {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding: 0.75rem !important;
+    border-top: 1px solid #dee2e6 !important;
+    border-bottom-right-radius: calc(0.5rem - 1px) !important;
+    border-bottom-left-radius: calc(0.5rem - 1px) !important;
+}
+
+/* 16. CORRECTION POUR LES BOUTONS DE FERMETURE */
+.modal-header .close,
+.modal-header .btn-close {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    font-size: 1.5rem !important;
+    line-height: 1 !important;
+    color: #000 !important;
+    opacity: 0.5 !important;
+    cursor: pointer !important;
+}
+
+.modal-header .close:hover,
+.modal-header .btn-close:hover {
+    opacity: 1 !important;
+}
+
+/* 17. CORRECTION POUR LES TITRES DE MODALES */
+.modal-title {
+    margin-bottom: 0 !important;
+    line-height: 1.5 !important;
+    font-weight: 600 !important;
+}
+
+/* 18. CORRECTION POUR LES ANIMATIONS DE TRANSITION */
+.modal.fade .modal-dialog {
+    transition: transform 0.3s ease-out !important;
+}
+
+.modal-backdrop.fade {
+    transition: opacity 0.15s linear !important;
+}
+
+/* 19. CORRECTION FINALE POUR ASSURER LA VISIBILITÉ */
+.modal.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.modal-backdrop.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 0.5 !important;
+}
+
+/* 20. CORRECTION POUR LES MODALES IMBRIQUÉES */
+.modal-backdrop + .modal-backdrop {
+    display: none !important;
+}
+
+/* 21. CORRECTION POUR LES FOCUS */
+.modal:focus {
+    outline: none !important;
+}
+
+.modal-content:focus {
+    outline: none !important;
+}
+
+/* 22. CORRECTION POUR LES SCROLL */
+.modal {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+.modal-dialog {
+    max-height: calc(100vh - 1rem) !important;
+    overflow-y: auto !important;
+}
+
+/* 23. CORRECTION POUR LES MOBILES */
+@media (max-width: 576px) {
+    .modal-dialog {
+        margin: 0.25rem !important;
+        max-width: calc(100vw - 0.5rem) !important;
+    }
+}
+
+/* 24. CORRECTION POUR LES TABLETTES */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .modal-dialog {
+        margin: 1.75rem auto !important;
+        max-width: 500px !important;
+    }
+}
+
+/* 25. CORRECTION POUR LES DESKTOPS */
+@media (min-width: 992px) {
+    .modal-dialog {
+        margin: 1.75rem auto !important;
+        max-width: 500px !important;
+    }
+    
+    .modal-lg .modal-dialog {
+        max-width: 800px !important;
+    }
+    
+    .modal-xl .modal-dialog {
+        max-width: 1140px !important;
+    }
+}
+
+/* 26. CORRECTION POUR LES MODALES CENTRÉES */
+.modal-dialog-centered {
+    display: flex !important;
+    align-items: center !important;
+    min-height: calc(100% - 1rem) !important;
+}
+
+/* 27. CORRECTION POUR LES MODALES SCROLLABLES */
+.modal-dialog-scrollable {
+    height: calc(100% - 1rem) !important;
+}
+
+.modal-dialog-scrollable .modal-content {
+    max-height: 100% !important;
+    overflow: hidden !important;
+}
+
+.modal-dialog-scrollable .modal-body {
+    overflow-y: auto !important;
+}
+
+/* 28. CORRECTION POUR LES MODALES STATIQUES */
+.modal-static .modal-dialog {
+    transform: scale(1.02) !important;
+}
+
+/* 29. CORRECTION POUR LES MODALES SANS BACKDROP */
+.modal[data-bs-backdrop="false"] {
+    background-color: transparent !important;
+}
+
+/* 30. CORRECTION FINALE POUR GARANTIR LE FONCTIONNEMENT */
+.modal.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 1050 !important;
+}
+
+.modal-backdrop.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 0.5 !important;
+    z-index: 1040 !important;
+}
+
+/* 31. CORRECTION POUR LES CONFLITS AVEC D'AUTRES CSS */
+.modal * {
+    box-sizing: border-box !important;
+}
+
+.modal-backdrop * {
+    box-sizing: border-box !important;
+}
+
+/* 32. CORRECTION POUR LES PERFORMANCES */
+.modal {
+    will-change: transform !important;
+    transform: translateZ(0) !important;
+    backface-visibility: hidden !important;
+}
+
+.modal-backdrop {
+    will-change: opacity !important;
+    transform: translateZ(0) !important;
+    backface-visibility: hidden !important;
+}
+
+/* 33. CORRECTION POUR LES ACCESSIBILITÉ */
+.modal[aria-hidden="true"] {
+    display: none !important;
+}
+
+.modal[aria-hidden="false"] {
+    display: block !important;
+}
+
+/* 34. CORRECTION POUR LES FOCUS TRAP */
+.modal:focus {
+    outline: none !important;
+}
+
+.modal-content:focus {
+    outline: none !important;
+}
+
+/* 35. CORRECTION FINALE POUR ASSURER LA COMPATIBILITÉ */
+.modal.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 1050 !important;
+    pointer-events: auto !important;
+}
+
+.modal-backdrop.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 0.5 !important;
+    z-index: 1040 !important;
+    pointer-events: auto !important;
+} 

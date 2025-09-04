@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Complet des Connexions</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 20px; 
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-section { 
+            margin: 20px 0; 
+            padding: 15px; 
+            border: 1px solid #ddd; 
+            border-radius: 5px; 
+            background: #fafafa;
+        }
+        .success { 
+            background-color: #d4edda; 
+            border-color: #c3e6cb; 
+            color: #155724;
+        }
+        .error { 
+            background-color: #f8d7da; 
+            border-color: #f5c6cb; 
+            color: #721c24;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border-color: #ffeaa7;
+            color: #856404;
+        }
+        button { 
+            padding: 10px 15px; 
+            margin: 5px; 
+            cursor: pointer; 
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        pre { 
+            background: #f8f9fa; 
+            padding: 10px; 
+            border-radius: 3px; 
+            overflow-x: auto; 
+            border: 1px solid #e9ecef;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .status.success { background: #28a745; color: white; }
+        .status.error { background: #dc3545; color: white; }
+        .status.warning { background: #ffc107; color: black; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔧 Test Complet des Connexions</h1>
+            <p>Vérification de tous les modules et opérations CRUD</p>
+        </div>
+        
+        <div class="test-section">
+            <h3>🌐 Test de Connexion à la Base de Données</h3>
+            <button onclick="testConnection()">Tester la connexion</button>
+            <div id="connection-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>📊 Test des Tables</h3>
+            <button onclick="testTables()">Vérifier toutes les tables</button>
+            <div id="tables-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>🔧 Test des Équipements</h3>
+            <button onclick="testEquipements()">Tester les équipements</button>
+            <div id="equipements-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>👨‍🎓 Test des Étudiants</h3>
+            <button onclick="testEtudiants()">Tester les étudiants</button>
+            <div id="etudiants-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>👨‍🏫 Test des Enseignants</h3>
+            <button onclick="testEnseignants()">Tester les enseignants</button>
+            <div id="enseignants-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>📚 Test des Cours</h3>
+            <button onclick="testCours()">Tester les cours</button>
+            <div id="cours-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>🏢 Test des Salles</h3>
+            <button onclick="testSalles()">Tester les salles</button>
+            <div id="salles-result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>🚀 Test Complet</h3>
+            <button onclick="testAll()">Lancer tous les tests</button>
+            <div id="all-result"></div>
+        </div>
+    </div>
+
+    <script>
+        function displayResult(elementId, data, type = 'info') {
+            const element = document.getElementById(elementId);
+            element.className = type;
+            element.innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+        }
+
+        function testConnection() {
+            fetch('test_all_connections.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('connection-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('connection-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testTables() {
+            fetch('test_all_connections.php?action=tables')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('tables-result', data, 'info');
+                })
+                .catch(error => {
+                    displayResult('tables-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testEquipements() {
+            fetch('debug_equipement.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    displayResult('equipements-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('equipements-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testEtudiants() {
+            // Test simple de récupération d'étudiants
+            fetch('Listesetudiants2.php')
+                .then(response => {
+                    if (response.ok) {
+                        return {success: true, message: 'Page des étudiants accessible'};
+                    } else {
+                        return {success: false, error: 'Erreur HTTP: ' + response.status};
+                    }
+                })
+                .then(data => {
+                    displayResult('etudiants-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('etudiants-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testEnseignants() {
+            // Test simple de récupération d'enseignants
+            fetch('Listesenseignants2.php')
+                .then(response => {
+                    if (response.ok) {
+                        return {success: true, message: 'Page des enseignants accessible'};
+                    } else {
+                        return {success: false, error: 'Erreur HTTP: ' + response.status};
+                    }
+                })
+                .then(data => {
+                    displayResult('enseignants-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('enseignants-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testCours() {
+            // Test simple de récupération de cours
+            fetch('Listescours2.php')
+                .then(response => {
+                    if (response.ok) {
+                        return {success: true, message: 'Page des cours accessible'};
+                    } else {
+                        return {success: false, error: 'Erreur HTTP: ' + response.status};
+                    }
+                })
+                .then(data => {
+                    displayResult('cours-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('cours-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testSalles() {
+            // Test simple de récupération de salles
+            fetch('Listessalles2.php')
+                .then(response => {
+                    if (response.ok) {
+                        return {success: true, message: 'Page des salles accessible'};
+                    } else {
+                        return {success: false, error: 'Erreur HTTP: ' + response.status};
+                    }
+                })
+                .then(data => {
+                    displayResult('salles-result', data, data.success ? 'success' : 'error');
+                })
+                .catch(error => {
+                    displayResult('salles-result', {error: error.message}, 'error');
+                });
+        }
+
+        function testAll() {
+            const results = {};
+            
+            // Test de connexion
+            fetch('test_all_connections.php?action=connection')
+                .then(response => response.json())
+                .then(data => {
+                    results.connection = data;
+                    return fetch('test_all_connections.php?action=tables');
+                })
+                .then(response => response.json())
+                .then(data => {
+                    results.tables = data;
+                    displayResult('all-result', results, 'info');
+                })
+                .catch(error => {
+                    displayResult('all-result', {error: error.message}, 'error');
+                });
+        }
+
+        // Test automatique au chargement de la page
+        window.onload = function() {
+            console.log('🔧 Démarrage des tests automatiques...');
+            testConnection();
+        };
+    </script>
+</body>
+</html> 

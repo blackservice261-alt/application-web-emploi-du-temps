@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Dashboard APIs</title>
+    <link href="bootstrap-5.3.3-dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .result {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <h1>Test des APIs Dashboard</h1>
+        
+        <div class="test-section">
+            <h3>Test API Statistiques</h3>
+            <button class="btn btn-primary" onclick="testStatistiques()">Tester les statistiques</button>
+            <div id="resultStatistiques" class="result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>Test API Emplois du Temps (Dashboard)</h3>
+            <button class="btn btn-success" onclick="testEmploisDuTemps()">Tester les emplois du temps</button>
+            <div id="resultEmploisDuTemps" class="result"></div>
+        </div>
+        
+        <div class="test-section">
+            <h3>Test API Tous les Emplois du Temps</h3>
+            <button class="btn btn-info" onclick="testTousEmploisDuTemps()">Tester tous les emplois du temps</button>
+            <div id="resultTousEmploisDuTemps" class="result"></div>
+        </div>
+    </div>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script>
+        function testStatistiques() {
+            $('#resultStatistiques').text('Chargement...');
+            $.get('api_statistiques_dashboard.php', function(data) {
+                $('#resultStatistiques').text(JSON.stringify(data, null, 2));
+            }, 'json').fail(function(xhr, status, error) {
+                $('#resultStatistiques').text('Erreur: ' + error + '\n' + xhr.responseText);
+            });
+        }
+
+        function testEmploisDuTemps() {
+            $('#resultEmploisDuTemps').text('Chargement...');
+            $.get('api_emplois_dashboard.php', function(data) {
+                $('#resultEmploisDuTemps').text(JSON.stringify(data, null, 2));
+            }, 'json').fail(function(xhr, status, error) {
+                $('#resultEmploisDuTemps').text('Erreur: ' + error + '\n' + xhr.responseText);
+            });
+        }
+
+        function testTousEmploisDuTemps() {
+            $('#resultTousEmploisDuTemps').text('Chargement...');
+            $.get('api_emplois_tous.php', function(data) {
+                $('#resultTousEmploisDuTemps').text(JSON.stringify(data, null, 2));
+            }, 'json').fail(function(xhr, status, error) {
+                $('#resultTousEmploisDuTemps').text('Erreur: ' + error + '\n' + xhr.responseText);
+            });
+        }
+    </script>
+</body>
+</html> 
